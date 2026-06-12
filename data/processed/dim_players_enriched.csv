@@ -1,0 +1,657 @@
+player,player_clean,player_id,full_name,photo_url,nationality,position,height,weight,height_cm,position_pt,draft_year
+Karl-Anthony Towns,karl-anthony towns,1626157.0,Karl-Anthony Towns,https://cdn.nba.com/headshots/nba/latest/1040x760/1626157.png,USA,Center-Forward,7-0,248,213.0,,2015
+D'Angelo Russell,d'angelo russell,1626156.0,D'Angelo Russell,https://cdn.nba.com/headshots/nba/latest/1040x760/1626156.png,USA,Guard,6-3,193,190.0,Armador,2015
+Jahlil Okafor,jahlil okafor,1626143.0,Jahlil Okafor,https://cdn.nba.com/headshots/nba/latest/1040x760/1626143.png,USA,Center-Forward,6-10,270,208.0,,2015
+Kristaps Porziņģis,kristaps porzingis,204001.0,Kristaps Porziņģis,https://cdn.nba.com/headshots/nba/latest/1040x760/204001.png,Latvia,Forward-Center,7-2,240,218.0,Ala-Pivô,2015
+Mario Hezonja,mario hezonja,1626209.0,Mario Hezonja,https://cdn.nba.com/headshots/nba/latest/1040x760/1626209.png,Croatia,Forward-Guard,6-8,220,203.0,,2015
+Willie Cauley-Stein,willie cauley-stein,1626161.0,Willie Cauley-Stein,https://cdn.nba.com/headshots/nba/latest/1040x760/1626161.png,USA,Center,7-0,240,213.0,Pivô,2015
+Emmanuel Mudiay,emmanuel mudiay,1626144.0,Emmanuel Mudiay,https://cdn.nba.com/headshots/nba/latest/1040x760/1626144.png,Democratic Republic of the Congo,Guard,6-3,200,190.0,Armador,2015
+Stanley Johnson,stanley johnson,1626169.0,Stanley Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1626169.png,USA,Forward-Guard,6-6,242,198.0,,2015
+Frank Kaminsky,frank kaminsky,1626163.0,Frank Kaminsky,https://cdn.nba.com/headshots/nba/latest/1040x760/1626163.png,USA,Forward-Center,7-0,240,213.0,Ala-Pivô,2015
+Justise Winslow,justise winslow,1626159.0,Justise Winslow,https://cdn.nba.com/headshots/nba/latest/1040x760/1626159.png,USA,Forward-Guard,6-6,222,198.0,,2015
+Myles Turner,myles turner,1626167.0,Myles Turner,https://cdn.nba.com/headshots/nba/latest/1040x760/1626167.png,USA,Center-Forward,6-11,250,211.0,,2015
+Trey Lyles,trey lyles,1626168.0,Trey Lyles,https://cdn.nba.com/headshots/nba/latest/1040x760/1626168.png,Canada,Forward,6-9,234,206.0,Ala,2015
+Devin Booker,devin booker,1626164.0,Devin Booker,https://cdn.nba.com/headshots/nba/latest/1040x760/1626164.png,USA,Guard,6-5,206,196.0,Armador,2015
+Cameron Payne,cameron payne,1626166.0,Cameron Payne,https://cdn.nba.com/headshots/nba/latest/1040x760/1626166.png,USA,Guard,6-2,183,188.0,Armador,2015
+Kelly Oubre Jr.,kelly oubre jr.,1626162.0,Kelly Oubre Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1626162.png,USA,Forward-Guard,6-8,210,203.0,,2015
+Terry Rozier,terry rozier,1626179.0,Terry Rozier,https://cdn.nba.com/headshots/nba/latest/1040x760/1626179.png,USA,Guard,6-1,190,185.0,Armador,2015
+Rashad Vaughn,rashad vaughn,1626173.0,Rashad Vaughn,https://cdn.nba.com/headshots/nba/latest/1040x760/1626173.png,USA,Guard,6-6,202,198.0,Armador,2015
+Sam Dekker,sam dekker,1626155.0,Sam Dekker,https://cdn.nba.com/headshots/nba/latest/1040x760/1626155.png,USA,Forward,6-8,219,203.0,Ala,2015
+Jerian Grant,jerian grant,1626170.0,Jerian Grant,https://cdn.nba.com/headshots/nba/latest/1040x760/1626170.png,USA,Guard,6-4,198,193.0,Armador,2015
+Delon Wright,delon wright,1626153.0,Delon Wright,https://cdn.nba.com/headshots/nba/latest/1040x760/1626153.png,USA,Guard,6-5,185,196.0,Armador,2015
+Justin Anderson,justin anderson,1626147.0,Justin Anderson,https://cdn.nba.com/headshots/nba/latest/1040x760/1626147.png,USA,Forward-Guard,6-5,231,196.0,,2015
+Bobby Portis,bobby portis,1626171.0,Bobby Portis,https://cdn.nba.com/headshots/nba/latest/1040x760/1626171.png,USA,Forward,6-9,250,206.0,Ala,2015
+Rondae Hollis-Jefferson,rondae hollis-jefferson,1626178.0,Rondae Hollis-Jefferson,https://cdn.nba.com/headshots/nba/latest/1040x760/1626178.png,USA,Forward,6-6,217,198.0,Ala,2015
+Tyus Jones,tyus jones,1626145.0,Tyus Jones,https://cdn.nba.com/headshots/nba/latest/1040x760/1626145.png,USA,Guard,6-0,196,183.0,Armador,2015
+Jarell Martin,jarell martin,1626185.0,Jarell Martin,https://cdn.nba.com/headshots/nba/latest/1040x760/1626185.png,USA,Forward,6-10,239,208.0,Ala,2015
+Nikola Milutinov,nikola milutinov,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Larry Nance Jr.,larry nance jr.,1626204.0,Larry Nance Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1626204.png,USA,Forward-Center,6-6,245,198.0,Ala-Pivô,2015
+R.J. Hunter,r.j. hunter,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Chris McCullough,chris mccullough,1626191.0,Chris McCullough,https://cdn.nba.com/headshots/nba/latest/1040x760/1626191.png,USA,Forward,6-9,215,206.0,Ala,2015
+Kevon Looney,kevon looney,1626172.0,Kevon Looney,https://cdn.nba.com/headshots/nba/latest/1040x760/1626172.png,USA,Forward,6-9,222,206.0,Ala,2015
+Cedi Osman,cedi osman,1626224.0,Cedi Osman,https://cdn.nba.com/headshots/nba/latest/1040x760/1626224.png,Turkey,Forward,6-7,230,201.0,Ala,2015
+Montrezl Harrell,montrezl harrell,1626149.0,Montrezl Harrell,https://cdn.nba.com/headshots/nba/latest/1040x760/1626149.png,USA,Forward-Center,6-7,240,201.0,Ala-Pivô,2015
+Jordan Mickey,jordan mickey,1626175.0,Jordan Mickey,https://cdn.nba.com/headshots/nba/latest/1040x760/1626175.png,USA,Center-Forward,6-8,235,203.0,,2015
+Anthony Brown,anthony brown,1626148.0,Anthony Brown,https://cdn.nba.com/headshots/nba/latest/1040x760/1626148.png,USA,Forward-Guard,6-7,224,201.0,,2015
+Willy Hernangómez,willy hernangomez,1626195.0,Willy Hernangomez,https://cdn.nba.com/headshots/nba/latest/1040x760/1626195.png,Spain,Center-Forward,6-11,250,211.0,,2015
+Rakeem Christmas,rakeem christmas,1626176.0,Rakeem Christmas,https://cdn.nba.com/headshots/nba/latest/1040x760/1626176.png,USA,Forward,6-9,250,206.0,Ala,2015
+Richaun Holmes,richaun holmes,1626158.0,Richaun Holmes,https://cdn.nba.com/headshots/nba/latest/1040x760/1626158.png,USA,Forward,6-9,235,206.0,Ala,2015
+Darrun Hilliard,darrun hilliard,1626199.0,Darrun Hilliard,https://cdn.nba.com/headshots/nba/latest/1040x760/1626199.png,USA,Guard,6-6,220,198.0,Armador,2015
+Juan Pablo Vaulet,juan pablo vaulet,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Josh Richardson,josh richardson,1626196.0,Josh Richardson,https://cdn.nba.com/headshots/nba/latest/1040x760/1626196.png,USA,Guard,6-5,200,196.0,Armador,2015
+Pat Connaughton,pat connaughton,1626192.0,Pat Connaughton,https://cdn.nba.com/headshots/nba/latest/1040x760/1626192.png,USA,Guard,6-5,209,196.0,Armador,2015
+Olivier Hanlan,olivier hanlan,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Joe Young,joe young,1626202.0,Joe Young,https://cdn.nba.com/headshots/nba/latest/1040x760/1626202.png,USA,Guard,6-2,185,188.0,Armador,2015
+Andrew Harrison,andrew harrison,1626150.0,Andrew Harrison,https://cdn.nba.com/headshots/nba/latest/1040x760/1626150.png,USA,Guard,6-6,213,198.0,Armador,2015
+Marcus Thornton,marcus thornton,201977.0,Marcus Thornton,https://cdn.nba.com/headshots/nba/latest/1040x760/201977.png,USA,Guard-Forward,6-4,205,193.0,Ala-Armador,2015
+Norman Powell,norman powell,1626181.0,Norman Powell,https://cdn.nba.com/headshots/nba/latest/1040x760/1626181.png,USA,Guard,6-3,215,190.0,Armador,2015
+Artūras Gudaitis,arturas gudaitis,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Dakari Johnson,dakari johnson,1626177.0,Dakari Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1626177.png,USA,Center,7-0,255,213.0,Pivô,2015
+Aaron White,aaron white,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Marcus Eriksson,marcus eriksson,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Tyler Harvey,tyler harvey,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Satnam Singh,satnam singh,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Sir'Dominic Pointer,sir'dominic pointer,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Dani Díez,dani diez,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Cady Lalanne,cady lalanne,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Branden Dawson,branden dawson,1626183.0,Branden Dawson,https://cdn.nba.com/headshots/nba/latest/1040x760/1626183.png,USA,Forward,6-6,225,198.0,Ala,2015
+Nikola Radičević,nikola radicevic,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+J.P. Tokoto,j.p. tokoto,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Dimitrios Agravanis,dimitrios agravanis,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Luka Mitrović,luka mitrovic,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2015
+Ben Simmons,ben simmons,1627732.0,Ben Simmons,https://cdn.nba.com/headshots/nba/latest/1040x760/1627732.png,Australia,Guard-Forward,6-10,240,208.0,Ala-Armador,2016
+Brandon Ingram,brandon ingram,1627742.0,Brandon Ingram,https://cdn.nba.com/headshots/nba/latest/1040x760/1627742.png,USA,Forward,6-8,190,203.0,Ala,2016
+Jaylen Brown,jaylen brown,1627759.0,Jaylen Brown,https://cdn.nba.com/headshots/nba/latest/1040x760/1627759.png,USA,Guard-Forward,6-6,223,198.0,Ala-Armador,2016
+Dragan Bender,dragan bender,1627733.0,Dragan Bender,https://cdn.nba.com/headshots/nba/latest/1040x760/1627733.png,Croatia,Forward,7-0,249,213.0,Ala,2016
+Kris Dunn,kris dunn,1627739.0,Kris Dunn,https://cdn.nba.com/headshots/nba/latest/1040x760/1627739.png,USA,Guard,6-3,205,190.0,Armador,2016
+Buddy Hield,buddy hield,1627741.0,Buddy Hield,https://cdn.nba.com/headshots/nba/latest/1040x760/1627741.png,Bahamas,Guard,6-4,220,193.0,Armador,2016
+Jamal Murray,jamal murray,1627750.0,Jamal Murray,https://cdn.nba.com/headshots/nba/latest/1040x760/1627750.png,Canada,Guard,6-4,215,193.0,Armador,2016
+Marquese Chriss,marquese chriss,1627737.0,Marquese Chriss,https://cdn.nba.com/headshots/nba/latest/1040x760/1627737.png,USA,Forward,6-9,240,206.0,Ala,2016
+Jakob Poeltl,jakob poeltl,1627751.0,Jakob Poeltl,https://cdn.nba.com/headshots/nba/latest/1040x760/1627751.png,Austria,Center,7-0,253,213.0,Pivô,2016
+Thon Maker,thon maker,1627748.0,Thon Maker,https://cdn.nba.com/headshots/nba/latest/1040x760/1627748.png,South Sudan,Forward-Center,7-0,221,213.0,Ala-Pivô,2016
+Domantas Sabonis,domantas sabonis,1627734.0,Domantas Sabonis,https://cdn.nba.com/headshots/nba/latest/1040x760/1627734.png,Lithuania,Forward-Center,6-10,240,208.0,Ala-Pivô,2016
+Taurean Prince,taurean prince,1627752.0,Taurean Prince,https://cdn.nba.com/headshots/nba/latest/1040x760/1627752.png,USA,Forward,6-6,218,198.0,Ala,2016
+Georgios Papagiannis,georgios papagiannis,1627834.0,Georgios Papagiannis,https://cdn.nba.com/headshots/nba/latest/1040x760/1627834.png,Greece,Center,7-1,240,216.0,Pivô,2016
+Denzel Valentine,denzel valentine,1627756.0,Denzel Valentine,https://cdn.nba.com/headshots/nba/latest/1040x760/1627756.png,USA,Guard,6-4,220,193.0,Armador,2016
+Juancho Hernangómez,juancho hernangomez,1627823.0,Juancho Hernangomez,https://cdn.nba.com/headshots/nba/latest/1040x760/1627823.png,Spain,Forward,6-9,214,206.0,Ala,2016
+Guerschon Yabusele,guerschon yabusele,1627824.0,Guerschon Yabusele,https://cdn.nba.com/headshots/nba/latest/1040x760/1627824.png,France,Forward,6-7,265,201.0,Ala,2016
+Wade Baldwin,wade baldwin,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2016
+Henry Ellenson,henry ellenson,1627740.0,Henry Ellenson,https://cdn.nba.com/headshots/nba/latest/1040x760/1627740.png,USA,Forward-Center,6-10,240,208.0,Ala-Pivô,2016
+Malik Beasley,malik beasley,1627736.0,Malik Beasley,https://cdn.nba.com/headshots/nba/latest/1040x760/1627736.png,USA,Guard,6-4,187,193.0,Armador,2016
+Caris LeVert,caris levert,1627747.0,Caris LeVert,https://cdn.nba.com/headshots/nba/latest/1040x760/1627747.png,USA,Guard,6-7,205,201.0,Armador,2016
+DeAndre' Bembry,deandre' bembry,1627761.0,DeAndre' Bembry,https://cdn.nba.com/headshots/nba/latest/1040x760/1627761.png,USA,Guard-Forward,6-5,210,196.0,Ala-Armador,2016
+Malachi Richardson,malachi richardson,1627781.0,Malachi Richardson,https://cdn.nba.com/headshots/nba/latest/1040x760/1627781.png,USA,Guard,6-6,205,198.0,Armador,2016
+Ante Žižić,ante zizic,1627790.0,Ante Zizic,https://cdn.nba.com/headshots/nba/latest/1040x760/1627790.png,Croatia,Center,6-10,266,208.0,Pivô,2016
+Timothé Luwawu-Cabarrot,timothe luwawu-cabarrot,1627789.0,Timothe Luwawu-Cabarrot,https://cdn.nba.com/headshots/nba/latest/1040x760/1627789.png,France,Guard-Forward,6-7,215,201.0,Ala-Armador,2016
+Brice Johnson,brice johnson,1627744.0,Brice Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1627744.png,USA,Forward,6-10,230,208.0,Ala,2016
+Furkan Korkmaz,furkan korkmaz,1627788.0,Furkan Korkmaz,https://cdn.nba.com/headshots/nba/latest/1040x760/1627788.png,Turkey,Guard-Forward,6-7,202,201.0,Ala-Armador,2016
+Pascal Siakam,pascal siakam,1627783.0,Pascal Siakam,https://cdn.nba.com/headshots/nba/latest/1040x760/1627783.png,Cameroon,Forward,6-8,245,203.0,Ala,2016
+Skal Labissière,skal labissiere,1627746.0,Skal Labissiere,https://cdn.nba.com/headshots/nba/latest/1040x760/1627746.png,Haiti,Forward-Center,6-10,235,208.0,Ala-Pivô,2016
+Dejounte Murray,dejounte murray,1627749.0,Dejounte Murray,https://cdn.nba.com/headshots/nba/latest/1040x760/1627749.png,USA,Guard,6-4,180,193.0,Armador,2016
+Damian Jones,damian jones,1627745.0,Damian Jones,https://cdn.nba.com/headshots/nba/latest/1040x760/1627745.png,USA,Center,6-10,245,208.0,Pivô,2016
+Deyonta Davis,deyonta davis,1627738.0,Deyonta Davis,https://cdn.nba.com/headshots/nba/latest/1040x760/1627738.png,USA,Center-Forward,6-11,237,211.0,,2016
+Ivica Zubac,ivica zubac,1627826.0,Ivica Zubac,https://cdn.nba.com/headshots/nba/latest/1040x760/1627826.png,Croatia,Center,7-0,240,213.0,Pivô,2016
+Cheick Diallo,cheick diallo,1627767.0,Cheick Diallo,https://cdn.nba.com/headshots/nba/latest/1040x760/1627767.png,Mali,Forward-Center,6-8,219,203.0,Ala-Pivô,2016
+Tyler Ulis,tyler ulis,1627755.0,Tyler Ulis,https://cdn.nba.com/headshots/nba/latest/1040x760/1627755.png,USA,Guard,5-10,160,178.0,Armador,2016
+Rade Zagorac,rade zagorac,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2016
+Malcolm Brogdon,malcolm brogdon,1627763.0,Malcolm Brogdon,https://cdn.nba.com/headshots/nba/latest/1040x760/1627763.png,USA,Guard,6-4,229,193.0,Armador,2016
+Chinanu Onuaku,chinanu onuaku,1627778.0,Chinanu Onuaku,https://cdn.nba.com/headshots/nba/latest/1040x760/1627778.png,USA,Center,6-10,245,208.0,Pivô,2016
+Patrick McCaw,patrick mccaw,1627775.0,Patrick McCaw,https://cdn.nba.com/headshots/nba/latest/1040x760/1627775.png,USA,Guard,6-7,181,201.0,Armador,2016
+David Michineau,david michineau,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2016
+Diamond Stone,diamond stone,1627754.0,Diamond Stone,https://cdn.nba.com/headshots/nba/latest/1040x760/1627754.png,USA,Center,6-11,255,211.0,Pivô,2016
+Stephen Zimmerman,stephen zimmerman,1627757.0,Stephen Zimmerman,https://cdn.nba.com/headshots/nba/latest/1040x760/1627757.png,USA,Center,7-0,240,213.0,Pivô,2016
+Isaiah Whitehead,isaiah whitehead,1627785.0,Isaiah Whitehead,https://cdn.nba.com/headshots/nba/latest/1040x760/1627785.png,USA,Guard,6-4,213,193.0,Armador,2016
+Zhou Qi,zhou qi,1627753.0,Zhou Qi,https://cdn.nba.com/headshots/nba/latest/1040x760/1627753.png,China,Forward-Center,7-1,210,216.0,Ala-Pivô,2016
+Isaïa Cordinier,isaia cordinier,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2016
+Demetrius Jackson,demetrius jackson,1627743.0,Demetrius Jackson,https://cdn.nba.com/headshots/nba/latest/1040x760/1627743.png,USA,Guard,6-1,201,185.0,Armador,2016
+A.J. Hammons,a.j. hammons,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2016
+Jake Layman,jake layman,1627774.0,Jake Layman,https://cdn.nba.com/headshots/nba/latest/1040x760/1627774.png,USA,Forward,6-8,209,203.0,Ala,2016
+Paul Zipser,paul zipser,1627835.0,Paul Zipser,https://cdn.nba.com/headshots/nba/latest/1040x760/1627835.png,Germany,Forward,6-8,226,203.0,Ala,2016
+Michael Gbinije,michael gbinije,1627771.0,Michael Gbinije,https://cdn.nba.com/headshots/nba/latest/1040x760/1627771.png,USA,Guard-Forward,6-7,200,201.0,Ala-Armador,2016
+Georges Niang,georges niang,1627777.0,Georges Niang,https://cdn.nba.com/headshots/nba/latest/1040x760/1627777.png,USA,Forward,6-7,230,201.0,Ala,2016
+Ben Bentil,ben bentil,1627791.0,Ben Bentil,https://cdn.nba.com/headshots/nba/latest/1040x760/1627791.png,Ghana,Forward,6-9,235,206.0,Ala,2016
+Joel Bolomboy,joel bolomboy,1627762.0,Joel Bolomboy,https://cdn.nba.com/headshots/nba/latest/1040x760/1627762.png,Ukraine,Forward-Center,6-9,235,206.0,Ala-Pivô,2016
+Petr Cornelie,petr cornelie,1627822.0,Petr Cornelie,https://cdn.nba.com/headshots/nba/latest/1040x760/1627822.png,France,Forward,6-11,220,211.0,Ala,2016
+Kay Felder,kay felder,1627770.0,Kay Felder,https://cdn.nba.com/headshots/nba/latest/1040x760/1627770.png,USA,Guard,5-9,176,175.0,Armador,2016
+Marcus Paige,marcus paige,1627779.0,Marcus Paige,https://cdn.nba.com/headshots/nba/latest/1040x760/1627779.png,USA,Guard,6-0,164,183.0,Armador,2016
+Daniel Hamilton,daniel hamilton,1627772.0,Daniel Hamilton,https://cdn.nba.com/headshots/nba/latest/1040x760/1627772.png,USA,Guard-Forward,6-7,195,201.0,Ala-Armador,2016
+Wang Zhelin,wang zhelin,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2016
+Abdel Nader,abdel nader,1627846.0,Abdel Nader,https://cdn.nba.com/headshots/nba/latest/1040x760/1627846.png,Egypt,Forward,6-5,225,196.0,Ala,2016
+Isaiah Cousins,isaiah cousins,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2016
+Tyrone Wallace,tyrone wallace,1627820.0,Tyrone Wallace,https://cdn.nba.com/headshots/nba/latest/1040x760/1627820.png,USA,Guard,6-5,198,196.0,Armador,2016
+Markelle Fultz,markelle fultz,1628365.0,Markelle Fultz,https://cdn.nba.com/headshots/nba/latest/1040x760/1628365.png,USA,Guard,6-4,209,193.0,Armador,2017
+Lonzo Ball,lonzo ball,1628366.0,Lonzo Ball,https://cdn.nba.com/headshots/nba/latest/1040x760/1628366.png,USA,Guard,6-5,190,196.0,Armador,2017
+Jayson Tatum,jayson tatum,1628369.0,Jayson Tatum,https://cdn.nba.com/headshots/nba/latest/1040x760/1628369.png,USA,Forward-Guard,6-8,210,203.0,,2017
+Josh Jackson,josh jackson,1628367.0,Josh Jackson,https://cdn.nba.com/headshots/nba/latest/1040x760/1628367.png,USA,Guard-Forward,6-8,207,203.0,Ala-Armador,2017
+De'Aaron Fox,de'aaron fox,1628368.0,De'Aaron Fox,https://cdn.nba.com/headshots/nba/latest/1040x760/1628368.png,USA,Guard,6-3,185,190.0,Armador,2017
+Jonathan Isaac,jonathan isaac,1628371.0,Jonathan Isaac,https://cdn.nba.com/headshots/nba/latest/1040x760/1628371.png,USA,Forward,6-10,230,208.0,Ala,2017
+Lauri Markkanen,lauri markkanen,1628374.0,Lauri Markkanen,https://cdn.nba.com/headshots/nba/latest/1040x760/1628374.png,Finland,Forward-Center,7-1,240,216.0,Ala-Pivô,2017
+Frank Ntilikina,frank ntilikina,1628373.0,Frank Ntilikina,https://cdn.nba.com/headshots/nba/latest/1040x760/1628373.png,France,Guard,6-4,200,193.0,Armador,2017
+Dennis Smith Jr.,dennis smith jr.,1628372.0,Dennis Smith Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1628372.png,USA,Guard,6-3,205,190.0,Armador,2017
+Zach Collins,zach collins,1628380.0,Zach Collins,https://cdn.nba.com/headshots/nba/latest/1040x760/1628380.png,USA,Forward-Center,6-9,240,206.0,Ala-Pivô,2017
+Malik Monk,malik monk,1628370.0,Malik Monk,https://cdn.nba.com/headshots/nba/latest/1040x760/1628370.png,USA,Guard,6-3,200,190.0,Armador,2017
+Luke Kennard,luke kennard,1628379.0,Luke Kennard,https://cdn.nba.com/headshots/nba/latest/1040x760/1628379.png,USA,Guard,6-5,206,196.0,Armador,2017
+Donovan Mitchell,donovan mitchell,1628378.0,Donovan Mitchell,https://cdn.nba.com/headshots/nba/latest/1040x760/1628378.png,USA,Guard,6-2,215,188.0,Armador,2017
+Bam Adebayo,bam adebayo,1628389.0,Bam Adebayo,https://cdn.nba.com/headshots/nba/latest/1040x760/1628389.png,USA,Center-Forward,6-9,255,206.0,,2017
+Justin Jackson,justin jackson,1628382.0,Justin Jackson,https://cdn.nba.com/headshots/nba/latest/1040x760/1628382.png,USA,Forward,6-8,220,203.0,Ala,2017
+Justin Jackson,justin jackson,1628382.0,Justin Jackson,https://cdn.nba.com/headshots/nba/latest/1040x760/1628382.png,USA,Forward,6-8,220,203.0,Ala,2018
+Justin Patton,justin patton,1628383.0,Justin Patton,https://cdn.nba.com/headshots/nba/latest/1040x760/1628383.png,USA,Center,6-11,241,211.0,Pivô,2017
+D.J. Wilson,d.j. wilson,1628391.0,D.J. Wilson,https://cdn.nba.com/headshots/nba/latest/1040x760/1628391.png,USA,Forward,6-10,231,208.0,Ala,2017
+T.J. Leaf,t.j. leaf,1628388.0,T.J. Leaf,https://cdn.nba.com/headshots/nba/latest/1040x760/1628388.png,USA,Forward,6-10,222,208.0,Ala,2017
+John Collins,john collins,1628381.0,John Collins,https://cdn.nba.com/headshots/nba/latest/1040x760/1628381.png,USA,Forward-Center,6-9,226,206.0,Ala-Pivô,2017
+Harry Giles,harry giles,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2017
+Terrance Ferguson,terrance ferguson,1628390.0,Terrance Ferguson,https://cdn.nba.com/headshots/nba/latest/1040x760/1628390.png,USA,Guard,6-6,190,198.0,Armador,2017
+Jarrett Allen,jarrett allen,1628386.0,Jarrett Allen,https://cdn.nba.com/headshots/nba/latest/1040x760/1628386.png,USA,Center,6-9,243,206.0,Pivô,2017
+OG Anunoby,og anunoby,1628384.0,OG Anunoby,https://cdn.nba.com/headshots/nba/latest/1040x760/1628384.png,United Kingdom,Forward-Guard,6-7,240,201.0,,2017
+Tyler Lydon,tyler lydon,1628399.0,Tyler Lydon,https://cdn.nba.com/headshots/nba/latest/1040x760/1628399.png,USA,Forward,6-10,225,208.0,Ala,2017
+Anžejs Pasečņiks,anzejs pasecniks,1628394.0,Anžejs Pasečņiks,https://cdn.nba.com/headshots/nba/latest/1040x760/1628394.png,Latvia,Center-Forward,7-1,229,216.0,,2017
+Caleb Swanigan,caleb swanigan,1628403.0,Caleb Swanigan,https://cdn.nba.com/headshots/nba/latest/1040x760/1628403.png,USA,Forward,6-9,260,206.0,Ala,2017
+Kyle Kuzma,kyle kuzma,1628398.0,Kyle Kuzma,https://cdn.nba.com/headshots/nba/latest/1040x760/1628398.png,USA,Forward,6-8,221,203.0,Ala,2017
+Tony Bradley,tony bradley,1628396.0,Tony Bradley,https://cdn.nba.com/headshots/nba/latest/1040x760/1628396.png,USA,Center-Forward,6-10,248,208.0,,2017
+Derrick White,derrick white,1628401.0,Derrick White,https://cdn.nba.com/headshots/nba/latest/1040x760/1628401.png,USA,Guard,6-4,190,193.0,Armador,2017
+Josh Hart,josh hart,1628404.0,Josh Hart,https://cdn.nba.com/headshots/nba/latest/1040x760/1628404.png,USA,Guard,6-5,215,196.0,Armador,2017
+Frank Jackson,frank jackson,1628402.0,Frank Jackson,https://cdn.nba.com/headshots/nba/latest/1040x760/1628402.png,USA,Guard,6-3,205,190.0,Armador,2017
+Davon Reed,davon reed,1628432.0,Davon Reed,https://cdn.nba.com/headshots/nba/latest/1040x760/1628432.png,USA,Guard,6-5,206,196.0,Armador,2017
+Wes Iwundu,wes iwundu,1628411.0,Wes Iwundu,https://cdn.nba.com/headshots/nba/latest/1040x760/1628411.png,USA,Forward,6-6,195,198.0,Ala,2017
+Frank Mason III,frank mason iii,1628412.0,Frank Mason III,https://cdn.nba.com/headshots/nba/latest/1040x760/1628412.png,USA,Guard,5-11,190,180.0,Armador,2017
+Ivan Rabb,ivan rabb,1628397.0,Ivan Rabb,https://cdn.nba.com/headshots/nba/latest/1040x760/1628397.png,USA,Forward,6-10,220,208.0,Ala,2017
+Jonah Bolden,jonah bolden,1628413.0,Jonah Bolden,https://cdn.nba.com/headshots/nba/latest/1040x760/1628413.png,Australia,Forward,6-8,225,203.0,Ala,2017
+Semi Ojeleye,semi ojeleye,1628400.0,Semi Ojeleye,https://cdn.nba.com/headshots/nba/latest/1040x760/1628400.png,USA,Forward,6-6,240,198.0,Ala,2017
+Jordan Bell,jordan bell,1628395.0,Jordan Bell,https://cdn.nba.com/headshots/nba/latest/1040x760/1628395.png,USA,Forward,6-7,216,201.0,Ala,2017
+Jawun Evans,jawun evans,1628393.0,Jawun Evans,https://cdn.nba.com/headshots/nba/latest/1040x760/1628393.png,USA,Guard,6-0,190,183.0,Armador,2017
+Dwayne Bacon,dwayne bacon,1628407.0,Dwayne Bacon,https://cdn.nba.com/headshots/nba/latest/1040x760/1628407.png,USA,Guard-Forward,6-6,221,198.0,Ala-Armador,2017
+Tyler Dorsey,tyler dorsey,1628416.0,Tyler Dorsey,https://cdn.nba.com/headshots/nba/latest/1040x760/1628416.png,USA,Guard,6-4,180,193.0,Armador,2017
+Thomas Bryant,thomas bryant,1628418.0,Thomas Bryant,https://cdn.nba.com/headshots/nba/latest/1040x760/1628418.png,USA,Center-Forward,6-9,248,206.0,,2017
+Isaiah Hartenstein,isaiah hartenstein,1628392.0,Isaiah Hartenstein,https://cdn.nba.com/headshots/nba/latest/1040x760/1628392.png,Germany,Center-Forward,7-0,250,213.0,,2017
+Damyean Dotson,damyean dotson,1628422.0,Damyean Dotson,https://cdn.nba.com/headshots/nba/latest/1040x760/1628422.png,USA,Guard,6-5,210,196.0,Armador,2017
+Dillon Brooks,dillon brooks,1628415.0,Dillon Brooks,https://cdn.nba.com/headshots/nba/latest/1040x760/1628415.png,Canada,Guard-Forward,6-7,225,201.0,Ala-Armador,2017
+Sterling Brown,sterling brown,1628425.0,Sterling Brown,https://cdn.nba.com/headshots/nba/latest/1040x760/1628425.png,USA,Guard-Forward,6-5,219,196.0,Ala-Armador,2017
+Ike Anigbogu,ike anigbogu,1628387.0,Ike Anigbogu,https://cdn.nba.com/headshots/nba/latest/1040x760/1628387.png,USA,Center,6-10,250,208.0,Pivô,2017
+Sindarius Thornwell,sindarius thornwell,1628414.0,Sindarius Thornwell,https://cdn.nba.com/headshots/nba/latest/1040x760/1628414.png,USA,Guard,6-4,215,193.0,Armador,2017
+Vlatko Čančar,vlatko cancar,1628427.0,Vlatko Čančar,https://cdn.nba.com/headshots/nba/latest/1040x760/1628427.png,Slovenia,Forward,6-8,236,203.0,Ala,2017
+Mathias Lessort,mathias lessort,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2017
+Monte Morris,monte morris,1628420.0,Monté Morris,https://cdn.nba.com/headshots/nba/latest/1040x760/1628420.png,USA,Guard,6-2,183,188.0,Armador,2017
+Edmond Sumner,edmond sumner,1628410.0,Edmond Sumner,https://cdn.nba.com/headshots/nba/latest/1040x760/1628410.png,USA,Guard,6-4,196,193.0,Armador,2017
+Kadeem Allen,kadeem allen,1628443.0,Kadeem Allen,https://cdn.nba.com/headshots/nba/latest/1040x760/1628443.png,USA,Guard,6-1,200,185.0,Armador,2017
+Alec Peters,alec peters,1628409.0,Alec Peters,https://cdn.nba.com/headshots/nba/latest/1040x760/1628409.png,USA,Forward,6-9,235,206.0,Ala,2017
+Nigel Williams-Goss,nigel williams-goss,1628430.0,Nigel Williams-Goss,https://cdn.nba.com/headshots/nba/latest/1040x760/1628430.png,USA,Guard,6-2,190,188.0,Armador,2017
+Jabari Bird,jabari bird,1628444.0,Jabari Bird,https://cdn.nba.com/headshots/nba/latest/1040x760/1628444.png,USA,Guard,6-6,198,198.0,Armador,2017
+Sasha Vezenkov,sasha vezenkov,1628426.0,Sasha Vezenkov,https://cdn.nba.com/headshots/nba/latest/1040x760/1628426.png,Bulgaria,Forward,6-8,225,203.0,Ala,2017
+Ognjen Jaramaz,ognjen jaramaz,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2017
+Jaron Blossomgame,jaron blossomgame,1628417.0,Jaron Blossomgame,https://cdn.nba.com/headshots/nba/latest/1040x760/1628417.png,USA,Forward,6-8,220,203.0,Ala,2017
+Alpha Kaba,alpha kaba,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2017
+Deandre Ayton,deandre ayton,1629028.0,Deandre Ayton,https://cdn.nba.com/headshots/nba/latest/1040x760/1629028.png,Bahamas,Center,7-0,252,213.0,Pivô,2018
+Marvin Bagley III,marvin bagley iii,1628963.0,Marvin Bagley III,https://cdn.nba.com/headshots/nba/latest/1040x760/1628963.png,USA,Forward,6-10,235,208.0,Ala,2018
+Luka Dončić,luka doncic,1629029.0,Luka Dončić,https://cdn.nba.com/headshots/nba/latest/1040x760/1629029.png,Slovenia,Forward-Guard,6-8,230,203.0,,2018
+Jaren Jackson Jr.,jaren jackson jr.,1628991.0,Jaren Jackson Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1628991.png,USA,Forward-Center,6-10,242,208.0,Ala-Pivô,2018
+Trae Young,trae young,1629027.0,Trae Young,https://cdn.nba.com/headshots/nba/latest/1040x760/1629027.png,USA,Guard,6-2,164,188.0,Armador,2018
+Mo Bamba,mo bamba,1628964.0,Mo Bamba,https://cdn.nba.com/headshots/nba/latest/1040x760/1628964.png,USA,Center,7-0,231,213.0,Pivô,2018
+Wendell Carter Jr.,wendell carter jr.,1628976.0,Wendell Carter Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1628976.png,USA,Center-Forward,6-10,270,208.0,,2018
+Collin Sexton,collin sexton,1629012.0,Collin Sexton,https://cdn.nba.com/headshots/nba/latest/1040x760/1629012.png,USA,Guard,6-3,190,190.0,Armador,2018
+Kevin Knox,kevin knox,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2018
+Mikal Bridges,mikal bridges,1628969.0,Mikal Bridges,https://cdn.nba.com/headshots/nba/latest/1040x760/1628969.png,USA,Guard-Forward,6-6,209,198.0,Ala-Armador,2018
+Shai Gilgeous-Alexander,shai gilgeous-alexander,1628983.0,Shai Gilgeous-Alexander,https://cdn.nba.com/headshots/nba/latest/1040x760/1628983.png,Canada,Guard,6-6,195,198.0,Armador,2018
+Miles Bridges,miles bridges,1628970.0,Miles Bridges,https://cdn.nba.com/headshots/nba/latest/1040x760/1628970.png,USA,Forward,6-7,225,201.0,Ala,2018
+Jerome Robinson,jerome robinson,1629010.0,Jerome Robinson,https://cdn.nba.com/headshots/nba/latest/1040x760/1629010.png,USA,Guard,6-5,190,196.0,Armador,2018
+Michael Porter Jr.,michael porter jr.,1629008.0,Michael Porter Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1629008.png,USA,Forward,6-10,218,208.0,Ala,2018
+Troy Brown Jr.,troy brown jr.,1628972.0,Troy Brown Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1628972.png,USA,Guard-Forward,6-7,215,201.0,Ala-Armador,2018
+Zhaire Smith,zhaire smith,1629015.0,Zhaire Smith,https://cdn.nba.com/headshots/nba/latest/1040x760/1629015.png,USA,Guard,6-3,205,190.0,Armador,2018
+Donte DiVincenzo,donte divincenzo,1628978.0,Donte DiVincenzo,https://cdn.nba.com/headshots/nba/latest/1040x760/1628978.png,USA,Guard,6-4,203,193.0,Armador,2018
+Lonnie Walker IV,lonnie walker iv,1629022.0,Lonnie Walker IV,https://cdn.nba.com/headshots/nba/latest/1040x760/1629022.png,USA,Guard-Forward,6-4,204,193.0,Ala-Armador,2018
+Kevin Huerter,kevin huerter,1628989.0,Kevin Huerter,https://cdn.nba.com/headshots/nba/latest/1040x760/1628989.png,USA,Guard-Forward,6-6,190,198.0,Ala-Armador,2018
+Josh Okogie,josh okogie,1629006.0,Josh Okogie,https://cdn.nba.com/headshots/nba/latest/1040x760/1629006.png,Nigeria,Guard,6-4,213,193.0,Armador,2018
+Grayson Allen,grayson allen,1628960.0,Grayson Allen,https://cdn.nba.com/headshots/nba/latest/1040x760/1628960.png,USA,Guard,6-3,198,190.0,Armador,2018
+Chandler Hutchison,chandler hutchison,1628990.0,Chandler Hutchison,https://cdn.nba.com/headshots/nba/latest/1040x760/1628990.png,USA,Forward-Guard,6-6,210,198.0,,2018
+Aaron Holiday,aaron holiday,1628988.0,Aaron Holiday,https://cdn.nba.com/headshots/nba/latest/1040x760/1628988.png,USA,Guard,6-0,185,183.0,Armador,2018
+Anfernee Simons,anfernee simons,1629014.0,Anfernee Simons,https://cdn.nba.com/headshots/nba/latest/1040x760/1629014.png,USA,Guard,6-3,200,190.0,Armador,2018
+Moritz Wagner,moritz wagner,1629021.0,Moritz Wagner,https://cdn.nba.com/headshots/nba/latest/1040x760/1629021.png,Germany,Forward-Center,6-11,245,211.0,Ala-Pivô,2018
+Landry Shamet,landry shamet,1629013.0,Landry Shamet,https://cdn.nba.com/headshots/nba/latest/1040x760/1629013.png,USA,Guard,6-5,190,196.0,Armador,2018
+Robert Williams,robert williams,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2018
+Jacob Evans,jacob evans,1628980.0,Jacob Evans,https://cdn.nba.com/headshots/nba/latest/1040x760/1628980.png,USA,Guard-Forward,6-4,210,193.0,Ala-Armador,2018
+Džanan Musa,dzanan musa,1629058.0,Dzanan Musa,https://cdn.nba.com/headshots/nba/latest/1040x760/1629058.png,Bosnia and Herzegovina,Guard-Forward,6-9,217,206.0,Ala-Armador,2018
+Omari Spellman,omari spellman,1629016.0,Omari Spellman,https://cdn.nba.com/headshots/nba/latest/1040x760/1629016.png,USA,Forward,6-8,245,203.0,Ala,2018
+Elie Okobo,elie okobo,1629059.0,Elie Okobo,https://cdn.nba.com/headshots/nba/latest/1040x760/1629059.png,France,Forward-Guard,6-3,190,190.0,,2018
+Jevon Carter,jevon carter,1628975.0,Jevon Carter,https://cdn.nba.com/headshots/nba/latest/1040x760/1628975.png,USA,Guard,6-0,190,183.0,Armador,2018
+Jalen Brunson,jalen brunson,1628973.0,Jalen Brunson,https://cdn.nba.com/headshots/nba/latest/1040x760/1628973.png,USA,Guard,6-2,190,188.0,Armador,2018
+Devonte' Graham,devonte' graham,1628984.0,Devonte' Graham,https://cdn.nba.com/headshots/nba/latest/1040x760/1628984.png,USA,Guard,6-1,195,185.0,Armador,2018
+Melvin Frazier,melvin frazier,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2018
+Mitchell Robinson,mitchell robinson,1629011.0,Mitchell Robinson,https://cdn.nba.com/headshots/nba/latest/1040x760/1629011.png,USA,Center-Forward,7-0,240,213.0,,2018
+Gary Trent Jr.,gary trent jr.,1629018.0,Gary Trent Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1629018.png,USA,Guard,6-5,204,196.0,Armador,2018
+Khyri Thomas,khyri thomas,1629017.0,Khyri Thomas,https://cdn.nba.com/headshots/nba/latest/1040x760/1629017.png,USA,Guard,6-3,210,190.0,Armador,2018
+Isaac Bonga,isaac bonga,1629067.0,Isaac Bonga,https://cdn.nba.com/headshots/nba/latest/1040x760/1629067.png,Germany,Guard,6-8,180,203.0,Armador,2018
+Rodions Kurucs,rodions kurucs,1629066.0,Rodions Kurucs,https://cdn.nba.com/headshots/nba/latest/1040x760/1629066.png,Latvia,Forward,6-9,228,206.0,Ala,2018
+Jarred Vanderbilt,jarred vanderbilt,1629020.0,Jarred Vanderbilt,https://cdn.nba.com/headshots/nba/latest/1040x760/1629020.png,USA,Forward,6-8,214,203.0,Ala,2018
+Bruce Brown,bruce brown,1628971.0,Bruce Brown,https://cdn.nba.com/headshots/nba/latest/1040x760/1628971.png,USA,Guard-Forward,6-4,202,193.0,Ala-Armador,2018
+Issuf Sanon,issuf sanon,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2018
+Hamidou Diallo,hamidou diallo,1628977.0,Hamidou Diallo,https://cdn.nba.com/headshots/nba/latest/1040x760/1628977.png,USA,Guard,6-5,202,196.0,Armador,2018
+De'Anthony Melton,de'anthony melton,1629001.0,De'Anthony Melton,https://cdn.nba.com/headshots/nba/latest/1040x760/1629001.png,USA,Guard,6-2,200,188.0,Armador,2018
+Svi Mykhailiuk,svi mykhailiuk,1629004.0,Svi Mykhailiuk,https://cdn.nba.com/headshots/nba/latest/1040x760/1629004.png,Ukraine,Guard-Forward,6-7,205,201.0,Ala-Armador,2018
+Keita Bates-Diop,keita bates-diop,1628966.0,Keita Bates-Diop,https://cdn.nba.com/headshots/nba/latest/1040x760/1628966.png,USA,Forward,6-8,229,203.0,Ala,2018
+Chimezie Metu,chimezie metu,1629002.0,Chimezie Metu,https://cdn.nba.com/headshots/nba/latest/1040x760/1629002.png,USA,Forward-Center,6-10,225,208.0,Ala-Pivô,2018
+Alize Johnson,alize johnson,1628993.0,Alize Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1628993.png,USA,Forward,6-8,212,203.0,Ala,2018
+Tony Carr,tony carr,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2018
+Vince Edwards,vince edwards,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2018
+Devon Hall,devon hall,1628985.0,Devon Hall,https://cdn.nba.com/headshots/nba/latest/1040x760/1628985.png,USA,Guard,6-5,215,196.0,Armador,2018
+Shake Milton,shake milton,1629003.0,Shake Milton,https://cdn.nba.com/headshots/nba/latest/1040x760/1629003.png,USA,Guard,6-5,205,196.0,Armador,2018
+Arnoldas Kulboka,arnoldas kulboka,1629083.0,Arnoldas Kulboka,https://cdn.nba.com/headshots/nba/latest/1040x760/1629083.png,Lithuania,Forward,6-10,209,208.0,Ala,2018
+Ray Spalding,ray spalding,1629034.0,Ray Spalding,https://cdn.nba.com/headshots/nba/latest/1040x760/1629034.png,USA,Forward,6-9,225,206.0,Ala,2018
+Kevin Hervey,kevin hervey,1628987.0,Kevin Hervey,https://cdn.nba.com/headshots/nba/latest/1040x760/1628987.png,USA,Forward,6-9,230,206.0,Ala,2018
+Thomas Welsh,thomas welsh,1629118.0,Thomas Welsh,https://cdn.nba.com/headshots/nba/latest/1040x760/1629118.png,USA,Center,7-0,255,213.0,Pivô,2018
+George King,george king,77268.0,George King,https://cdn.nba.com/headshots/nba/latest/1040x760/77268.png,USA,Guard,6-0,175,183.0,Armador,2018
+George King,george king,1628994.0,George King,https://cdn.nba.com/headshots/nba/latest/1040x760/1628994.png,USA,Forward-Guard,6-6,220,198.0,,2018
+Kostas Antetokounmpo,kostas antetokounmpo,1628961.0,Kostas Antetokounmpo,https://cdn.nba.com/headshots/nba/latest/1040x760/1628961.png,Greece,Forward,6-10,200,208.0,Ala,2018
+Zion Williamson,zion williamson,1629627.0,Zion Williamson,https://cdn.nba.com/headshots/nba/latest/1040x760/1629627.png,USA,Forward,6-6,284,198.0,Ala,2019
+Ja Morant,ja morant,1629630.0,Ja Morant,https://cdn.nba.com/headshots/nba/latest/1040x760/1629630.png,USA,Guard,6-2,174,188.0,Armador,2019
+RJ Barrett,rj barrett,1629628.0,RJ Barrett,https://cdn.nba.com/headshots/nba/latest/1040x760/1629628.png,Canada,Forward-Guard,6-6,214,198.0,,2019
+De'Andre Hunter,de'andre hunter,1629631.0,De'Andre Hunter,https://cdn.nba.com/headshots/nba/latest/1040x760/1629631.png,USA,Forward-Guard,6-7,221,201.0,,2019
+Darius Garland,darius garland,1629636.0,Darius Garland,https://cdn.nba.com/headshots/nba/latest/1040x760/1629636.png,USA,Guard,6-1,192,185.0,Armador,2019
+Jarrett Culver,jarrett culver,1629633.0,Jarrett Culver,https://cdn.nba.com/headshots/nba/latest/1040x760/1629633.png,USA,Guard-Forward,6-6,195,198.0,Ala-Armador,2019
+Coby White,coby white,1629632.0,Coby White,https://cdn.nba.com/headshots/nba/latest/1040x760/1629632.png,USA,Guard,6-4,210,193.0,Armador,2019
+Jaxson Hayes,jaxson hayes,1629637.0,Jaxson Hayes,https://cdn.nba.com/headshots/nba/latest/1040x760/1629637.png,USA,Center-Forward,7-0,220,213.0,,2019
+Rui Hachimura,rui hachimura,1629060.0,Rui Hachimura,https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png,Japan,Forward,6-8,230,203.0,Ala,2019
+Cam Reddish,cam reddish,1629629.0,Cam Reddish,https://cdn.nba.com/headshots/nba/latest/1040x760/1629629.png,USA,Forward-Guard,6-7,217,201.0,,2019
+Cameron Johnson,cameron johnson,1629661.0,Cameron Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1629661.png,USA,Forward,6-8,210,203.0,Ala,2019
+P.J. Washington,p.j. washington,1629023.0,P.J. Washington,https://cdn.nba.com/headshots/nba/latest/1040x760/1629023.png,USA,Forward,6-7,230,201.0,Ala,2019
+Tyler Herro,tyler herro,1629639.0,Tyler Herro,https://cdn.nba.com/headshots/nba/latest/1040x760/1629639.png,USA,Guard,6-5,195,196.0,Armador,2019
+Romeo Langford,romeo langford,1629641.0,Romeo Langford,https://cdn.nba.com/headshots/nba/latest/1040x760/1629641.png,USA,Guard-Forward,6-5,216,196.0,Ala-Armador,2019
+Sekou Doumbouya,sekou doumbouya,1629635.0,Sekou Doumbouya,https://cdn.nba.com/headshots/nba/latest/1040x760/1629635.png,France,Forward,6-9,230,206.0,Ala,2019
+Chuma Okeke,chuma okeke,1629643.0,Chuma Okeke,https://cdn.nba.com/headshots/nba/latest/1040x760/1629643.png,USA,Forward,6-7,229,201.0,Ala,2019
+Nickeil Alexander-Walker,nickeil alexander-walker,1629638.0,Nickeil Alexander-Walker,https://cdn.nba.com/headshots/nba/latest/1040x760/1629638.png,Canada,Guard,6-5,205,196.0,Armador,2019
+Goga Bitadze,goga bitadze,1629048.0,Goga Bitadze,https://cdn.nba.com/headshots/nba/latest/1040x760/1629048.png,Georgia,Center-Forward,6-11,250,211.0,,2019
+Luka Šamanić,luka samanic,1629677.0,Luka Samanic,https://cdn.nba.com/headshots/nba/latest/1040x760/1629677.png,Croatia,Forward,6-10,227,208.0,Ala,2019
+Matisse Thybulle,matisse thybulle,1629680.0,Matisse Thybulle,https://cdn.nba.com/headshots/nba/latest/1040x760/1629680.png,USA,Guard-Forward,6-5,202,196.0,Ala-Armador,2019
+Brandon Clarke,brandon clarke,1629634.0,Brandon Clarke,https://cdn.nba.com/headshots/nba/latest/1040x760/1629634.png,Canada,Forward,6-8,215,203.0,Ala,2019
+Grant Williams,grant williams,1629684.0,Grant Williams,https://cdn.nba.com/headshots/nba/latest/1040x760/1629684.png,USA,Forward,6-7,236,201.0,Ala,2019
+Darius Bazley,darius bazley,1629647.0,Darius Bazley,https://cdn.nba.com/headshots/nba/latest/1040x760/1629647.png,USA,Forward,6-9,216,206.0,Ala,2019
+Ty Jerome,ty jerome,1629660.0,Ty Jerome,https://cdn.nba.com/headshots/nba/latest/1040x760/1629660.png,USA,Guard-Forward,6-5,195,196.0,Ala-Armador,2019
+Nassir Little,nassir little,1629642.0,Nassir Little,https://cdn.nba.com/headshots/nba/latest/1040x760/1629642.png,USA,Forward-Guard,6-6,220,198.0,,2019
+Dylan Windler,dylan windler,1629685.0,Dylan Windler,https://cdn.nba.com/headshots/nba/latest/1040x760/1629685.png,USA,Guard-Forward,6-7,196,201.0,Ala-Armador,2019
+Mfiondu Kabengele,mfiondu kabengele,1629662.0,Mfiondu Kabengele,https://cdn.nba.com/headshots/nba/latest/1040x760/1629662.png,Canada,Center,6-10,250,208.0,Pivô,2019
+Jordan Poole,jordan poole,1629673.0,Jordan Poole,https://cdn.nba.com/headshots/nba/latest/1040x760/1629673.png,USA,Guard,6-4,194,193.0,Armador,2019
+Keldon Johnson,keldon johnson,1629640.0,Keldon Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1629640.png,USA,Forward-Guard,6-6,220,198.0,,2019
+Kevin Porter Jr.,kevin porter jr.,1629645.0,Kevin Porter Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1629645.png,USA,Guard-Forward,6-5,203,196.0,Ala-Armador,2019
+Nic Claxton,nic claxton,1629651.0,Nic Claxton,https://cdn.nba.com/headshots/nba/latest/1040x760/1629651.png,USA,Center,6-11,215,211.0,Pivô,2019
+KZ Okpala,kz okpala,1629644.0,KZ Okpala,https://cdn.nba.com/headshots/nba/latest/1040x760/1629644.png,USA,Forward-Guard,6-8,215,203.0,,2019
+Carsen Edwards,carsen edwards,1629035.0,Carsen Edwards,https://cdn.nba.com/headshots/nba/latest/1040x760/1629035.png,USA,Guard,5-11,200,180.0,Armador,2019
+Bruno Fernando,bruno fernando,1628981.0,Bruno Fernando,https://cdn.nba.com/headshots/nba/latest/1040x760/1628981.png,Angola,Forward-Center,6-9,240,206.0,Ala-Pivô,2019
+Didi Louzada,didi louzada,1629712.0,Didi Louzada,https://cdn.nba.com/headshots/nba/latest/1040x760/1629712.png,Brazil,Guard,6-5,188,196.0,Armador,2019
+Cody Martin,cody martin,1628998.0,Cody Martin,https://cdn.nba.com/headshots/nba/latest/1040x760/1628998.png,USA,Forward,6-6,205,198.0,Ala,2019
+Deividas Sirvydis,deividas sirvydis,1629686.0,Deividas Sirvydis,https://cdn.nba.com/headshots/nba/latest/1040x760/1629686.png,Lithuania,Forward-Guard,6-8,190,203.0,,2019
+Daniel Gafford,daniel gafford,1629655.0,Daniel Gafford,https://cdn.nba.com/headshots/nba/latest/1040x760/1629655.png,USA,Forward-Center,6-10,265,208.0,Ala-Pivô,2019
+Alen Smailagić,alen smailagic,1629346.0,Alen Smailagic,https://cdn.nba.com/headshots/nba/latest/1040x760/1629346.png,Serbia,Forward,6-10,215,208.0,Ala,2019
+Justin James,justin james,1629713.0,Justin James,https://cdn.nba.com/headshots/nba/latest/1040x760/1629713.png,USA,Guard-Forward,6-7,190,201.0,Ala-Armador,2019
+Eric Paschall,eric paschall,1629672.0,Eric Paschall,https://cdn.nba.com/headshots/nba/latest/1040x760/1629672.png,USA,Forward,6-6,255,198.0,Ala,2019
+Admiral Schofield,admiral schofield,1629678.0,Admiral Schofield,https://cdn.nba.com/headshots/nba/latest/1040x760/1629678.png,United Kingdom,Forward,6-5,241,196.0,Ala,2019
+Jaylen Nowell,jaylen nowell,1629669.0,Jaylen Nowell,https://cdn.nba.com/headshots/nba/latest/1040x760/1629669.png,USA,Guard,6-4,201,193.0,Armador,2019
+Bol Bol,bol bol,1629626.0,Bol Bol,https://cdn.nba.com/headshots/nba/latest/1040x760/1629626.png,Sudan,Center-Forward,7-3,220,221.0,,2019
+Isaiah Roby,isaiah roby,1629676.0,Isaiah Roby,https://cdn.nba.com/headshots/nba/latest/1040x760/1629676.png,USA,Forward,6-8,230,203.0,Ala,2019
+Talen Horton-Tucker,talen horton-tucker,1629659.0,Talen Horton-Tucker,https://cdn.nba.com/headshots/nba/latest/1040x760/1629659.png,USA,Guard,6-4,234,193.0,Armador,2019
+Ignas Brazdeikis,ignas brazdeikis,1629649.0,Ignas Brazdeikis,https://cdn.nba.com/headshots/nba/latest/1040x760/1629649.png,Canada,Forward,6-6,221,198.0,Ala,2019
+Terance Mann,terance mann,1629611.0,Terance Mann,https://cdn.nba.com/headshots/nba/latest/1040x760/1629611.png,USA,Guard-Forward,6-6,215,198.0,Ala-Armador,2019
+Quinndary Weatherspoon,quinndary weatherspoon,1629683.0,Quinndary Weatherspoon,https://cdn.nba.com/headshots/nba/latest/1040x760/1629683.png,USA,Guard,6-3,205,190.0,Armador,2019
+Jarrell Brantley,jarrell brantley,1629714.0,Jarrell Brantley,https://cdn.nba.com/headshots/nba/latest/1040x760/1629714.png,USA,Forward,6-5,250,196.0,Ala,2019
+Tremont Waters,tremont waters,1629682.0,Tremont Waters,https://cdn.nba.com/headshots/nba/latest/1040x760/1629682.png,USA,Guard,5-10,175,178.0,Armador,2019
+Jalen McDaniels,jalen mcdaniels,1629667.0,Jalen McDaniels,https://cdn.nba.com/headshots/nba/latest/1040x760/1629667.png,USA,Forward,6-9,190,206.0,Ala,2019
+Justin Wright-Foreman,justin wright-foreman,1629625.0,Justin Wright-Foreman,https://cdn.nba.com/headshots/nba/latest/1040x760/1629625.png,USA,Guard,6-0,190,183.0,Armador,2019
+Marial Shayok,marial shayok,1629621.0,Marial Shayok,https://cdn.nba.com/headshots/nba/latest/1040x760/1629621.png,Canada,Guard-Forward,6-5,198,196.0,Ala-Armador,2019
+Kyle Guy,kyle guy,1629657.0,Kyle Guy,https://cdn.nba.com/headshots/nba/latest/1040x760/1629657.png,USA,Guard,6-1,167,185.0,Armador,2019
+Jaylen Hands,jaylen hands,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2019
+Jordan Bone,jordan bone,1629648.0,Jordan Bone,https://cdn.nba.com/headshots/nba/latest/1040x760/1629648.png,USA,Guard,6-2,180,188.0,Armador,2019
+Miye Oni,miye oni,1629671.0,Miye Oni,https://cdn.nba.com/headshots/nba/latest/1040x760/1629671.png,USA,Guard-Forward,6-5,206,196.0,Ala-Armador,2019
+Dewan Hernandez,dewan hernandez,1629608.0,Dewan Hernandez,https://cdn.nba.com/headshots/nba/latest/1040x760/1629608.png,USA,Center-Forward,6-10,235,208.0,,2019
+Vanja Marinković,vanja marinkovic,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2019
+Anthony Edwards,anthony edwards,1630162.0,Anthony Edwards,https://cdn.nba.com/headshots/nba/latest/1040x760/1630162.png,USA,Guard,6-4,225,193.0,Armador,2020
+James Wiseman,james wiseman,1630164.0,James Wiseman,https://cdn.nba.com/headshots/nba/latest/1040x760/1630164.png,USA,Center,6-11,240,211.0,Pivô,2020
+LaMelo Ball,lamelo ball,1630163.0,LaMelo Ball,https://cdn.nba.com/headshots/nba/latest/1040x760/1630163.png,USA,Guard,6-7,180,201.0,Armador,2020
+Patrick Williams,patrick williams,1630172.0,Patrick Williams,https://cdn.nba.com/headshots/nba/latest/1040x760/1630172.png,USA,Forward,6-6,235,198.0,Ala,2020
+Isaac Okoro,isaac okoro,1630171.0,Isaac Okoro,https://cdn.nba.com/headshots/nba/latest/1040x760/1630171.png,USA,Forward-Guard,6-4,225,193.0,,2020
+Onyeka Okongwu,onyeka okongwu,1630168.0,Onyeka Okongwu,https://cdn.nba.com/headshots/nba/latest/1040x760/1630168.png,USA,Forward-Center,6-10,240,208.0,Ala-Pivô,2020
+Killian Hayes,killian hayes,1630165.0,Killian Hayes,https://cdn.nba.com/headshots/nba/latest/1040x760/1630165.png,France,Guard,6-4,195,193.0,Armador,2020
+Obi Toppin,obi toppin,1630167.0,Obi Toppin,https://cdn.nba.com/headshots/nba/latest/1040x760/1630167.png,USA,Forward,6-9,220,206.0,Ala,2020
+Deni Avdija,deni avdija,1630166.0,Deni Avdija,https://cdn.nba.com/headshots/nba/latest/1040x760/1630166.png,Israel,Forward,6-8,228,203.0,Ala,2020
+Jalen Smith,jalen smith,1630188.0,Jalen Smith,https://cdn.nba.com/headshots/nba/latest/1040x760/1630188.png,USA,Forward-Center,6-8,244,203.0,Ala-Pivô,2020
+Devin Vassell,devin vassell,1630170.0,Devin Vassell,https://cdn.nba.com/headshots/nba/latest/1040x760/1630170.png,USA,Guard-Forward,6-5,200,196.0,Ala-Armador,2020
+Tyrese Haliburton,tyrese haliburton,1630169.0,Tyrese Haliburton,https://cdn.nba.com/headshots/nba/latest/1040x760/1630169.png,USA,Guard,6-5,185,196.0,Armador,2020
+Kira Lewis Jr.,kira lewis jr.,1630184.0,Kira Lewis Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1630184.png,USA,Guard,6-1,170,185.0,Armador,2020
+Aaron Nesmith,aaron nesmith,1630174.0,Aaron Nesmith,https://cdn.nba.com/headshots/nba/latest/1040x760/1630174.png,USA,Guard-Forward,6-5,215,196.0,Ala-Armador,2020
+Cole Anthony,cole anthony,1630175.0,Cole Anthony,https://cdn.nba.com/headshots/nba/latest/1040x760/1630175.png,USA,Guard,6-2,185,188.0,Armador,2020
+Isaiah Stewart,isaiah stewart,1630191.0,Isaiah Stewart,https://cdn.nba.com/headshots/nba/latest/1040x760/1630191.png,USA,Forward-Center,6-8,250,203.0,Ala-Pivô,2020
+Aleksej Pokusevski,aleksej pokusevski,1630197.0,Aleksej Pokusevski,https://cdn.nba.com/headshots/nba/latest/1040x760/1630197.png,Serbia,Forward,7-0,210,213.0,Ala,2020
+Josh Green,josh green,1630182.0,Josh Green,https://cdn.nba.com/headshots/nba/latest/1040x760/1630182.png,Australia,Guard,6-6,200,198.0,Armador,2020
+Saddiq Bey,saddiq bey,1630180.0,Saddiq Bey,https://cdn.nba.com/headshots/nba/latest/1040x760/1630180.png,USA,Guard-Forward,6-8,215,203.0,Ala-Armador,2020
+Precious Achiuwa,precious achiuwa,1630173.0,Precious Achiuwa,https://cdn.nba.com/headshots/nba/latest/1040x760/1630173.png,Nigeria,Forward,6-8,243,203.0,Ala,2020
+Tyrese Maxey,tyrese maxey,1630178.0,Tyrese Maxey,https://cdn.nba.com/headshots/nba/latest/1040x760/1630178.png,USA,Guard,6-2,200,188.0,Armador,2020
+Zeke Nnaji,zeke nnaji,1630192.0,Zeke Nnaji,https://cdn.nba.com/headshots/nba/latest/1040x760/1630192.png,USA,Forward-Center,6-10,240,208.0,Ala-Pivô,2020
+Leandro Bolmaro,leandro bolmaro,1630195.0,Leandro Bolmaro,https://cdn.nba.com/headshots/nba/latest/1040x760/1630195.png,Argentina,Forward,6-6,200,198.0,Ala,2020
+R.J. Hampton,r.j. hampton,1630181.0,R.J. Hampton,https://cdn.nba.com/headshots/nba/latest/1040x760/1630181.png,USA,Guard,6-4,175,193.0,Armador,2020
+Immanuel Quickley,immanuel quickley,1630193.0,Immanuel Quickley,https://cdn.nba.com/headshots/nba/latest/1040x760/1630193.png,USA,Guard,6-2,190,188.0,Armador,2020
+Payton Pritchard,payton pritchard,1630202.0,Payton Pritchard,https://cdn.nba.com/headshots/nba/latest/1040x760/1630202.png,USA,Guard,6-1,195,185.0,Armador,2020
+Udoka Azubuike,udoka azubuike,1628962.0,Udoka Azubuike,https://cdn.nba.com/headshots/nba/latest/1040x760/1628962.png,Nigeria,Center-Forward,6-11,270,211.0,,2020
+Jaden McDaniels,jaden mcdaniels,1630183.0,Jaden McDaniels,https://cdn.nba.com/headshots/nba/latest/1040x760/1630183.png,USA,Forward,6-9,185,206.0,Ala,2020
+Malachi Flynn,malachi flynn,1630201.0,Malachi Flynn,https://cdn.nba.com/headshots/nba/latest/1040x760/1630201.png,USA,Guard,6-1,185,185.0,Armador,2020
+Desmond Bane,desmond bane,1630217.0,Desmond Bane,https://cdn.nba.com/headshots/nba/latest/1040x760/1630217.png,USA,Guard,6-6,215,198.0,Armador,2020
+Tyrell Terry,tyrell terry,1630179.0,Tyrell Terry,https://cdn.nba.com/headshots/nba/latest/1040x760/1630179.png,USA,Guard,6-2,160,188.0,Armador,2020
+Vernon Carey Jr.,vernon carey jr.,1630176.0,Vernon Carey Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1630176.png,USA,Center,6-10,270,208.0,Pivô,2020
+Daniel Oturu,daniel oturu,1630187.0,Daniel Oturu,https://cdn.nba.com/headshots/nba/latest/1040x760/1630187.png,USA,Center,6-8,240,203.0,Pivô,2020
+Théo Maledon,theo maledon,1630177.0,Theo Maledon,https://cdn.nba.com/headshots/nba/latest/1040x760/1630177.png,France,Guard,6-4,175,193.0,Armador,2020
+Xavier Tillman Sr.,xavier tillman sr.,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2020
+Tyler Bey,tyler bey,1630189.0,Tyler Bey,https://cdn.nba.com/headshots/nba/latest/1040x760/1630189.png,USA,Forward,6-7,215,201.0,Ala,2020
+Vít Krejčí,vit krejci,1630249.0,Vít Krejčí,https://cdn.nba.com/headshots/nba/latest/1040x760/1630249.png,Czech Republic,Guard,6-8,195,203.0,Armador,2020
+Saben Lee,saben lee,1630240.0,Saben Lee,https://cdn.nba.com/headshots/nba/latest/1040x760/1630240.png,USA,Guard,6-2,183,188.0,Armador,2020
+Elijah Hughes,elijah hughes,1630190.0,Elijah Hughes,https://cdn.nba.com/headshots/nba/latest/1040x760/1630190.png,USA,Guard,6-5,215,196.0,Armador,2020
+Robert Woodard II,robert woodard ii,1630218.0,Robert Woodard II,https://cdn.nba.com/headshots/nba/latest/1040x760/1630218.png,USA,Forward,6-6,235,198.0,Ala,2020
+Tre Jones,tre jones,1630200.0,Tre Jones,https://cdn.nba.com/headshots/nba/latest/1040x760/1630200.png,USA,Guard,6-1,190,185.0,Armador,2020
+Nick Richards,nick richards,1630208.0,Nick Richards,https://cdn.nba.com/headshots/nba/latest/1040x760/1630208.png,Jamaica,Center,6-11,245,211.0,Pivô,2020
+Jahmi'us Ramsey,jahmi'us ramsey,1630186.0,Jahmi'us Ramsey,https://cdn.nba.com/headshots/nba/latest/1040x760/1630186.png,USA,Guard,6-3,190,190.0,Armador,2020
+Marko Simonovic,marko simonovic,1630250.0,Marko Simonovic,https://cdn.nba.com/headshots/nba/latest/1040x760/1630250.png,Montenegro,Center,7-0,220,213.0,Pivô,2020
+Jordan Nwora,jordan nwora,1629670.0,Jordan Nwora,https://cdn.nba.com/headshots/nba/latest/1040x760/1629670.png,USA,Forward,6-8,225,203.0,Ala,2020
+CJ Elleby,cj elleby,1629604.0,CJ Elleby,https://cdn.nba.com/headshots/nba/latest/1040x760/1629604.png,USA,Forward-Guard,6-6,200,198.0,,2020
+Yam Madar,yam madar,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2020
+Nico Mannion,nico mannion,1630185.0,Nico Mannion,https://cdn.nba.com/headshots/nba/latest/1040x760/1630185.png,Italy,Guard,6-2,190,188.0,Armador,2020
+Isaiah Joe,isaiah joe,1630198.0,Isaiah Joe,https://cdn.nba.com/headshots/nba/latest/1040x760/1630198.png,USA,Guard,6-4,165,193.0,Armador,2020
+Skylar Mays,skylar mays,1630219.0,Skylar Mays,https://cdn.nba.com/headshots/nba/latest/1040x760/1630219.png,USA,Guard,6-3,205,190.0,Armador,2020
+Justinian Jessup,justinian jessup,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2020
+KJ Martin,kj martin,1630231.0,KJ Martin,https://cdn.nba.com/headshots/nba/latest/1040x760/1630231.png,USA,Forward,6-6,215,198.0,Ala,2020
+Cassius Winston,cassius winston,1630216.0,Cassius Winston,https://cdn.nba.com/headshots/nba/latest/1040x760/1630216.png,USA,Guard,6-1,185,185.0,Armador,2020
+Cassius Stanley,cassius stanley,1630199.0,Cassius Stanley,https://cdn.nba.com/headshots/nba/latest/1040x760/1630199.png,USA,Guard,6-5,190,196.0,Armador,2020
+Jay Scrubb,jay scrubb,1630206.0,Jay Scrubb,https://cdn.nba.com/headshots/nba/latest/1040x760/1630206.png,USA,Guard,6-5,220,196.0,Armador,2020
+Grant Riller,grant riller,1630203.0,Grant Riller,https://cdn.nba.com/headshots/nba/latest/1040x760/1630203.png,USA,Guard,6-2,190,188.0,Armador,2020
+Reggie Perry,reggie perry,1629617.0,Reggie Perry,https://cdn.nba.com/headshots/nba/latest/1040x760/1629617.png,USA,Forward-Center,6-8,250,203.0,Ala-Pivô,2020
+Paul Reed,paul reed,1630194.0,Paul Reed,https://cdn.nba.com/headshots/nba/latest/1040x760/1630194.png,USA,Forward,6-9,210,206.0,Ala,2020
+Jalen Harris,jalen harris,1630223.0,Jalen Harris,https://cdn.nba.com/headshots/nba/latest/1040x760/1630223.png,USA,Guard,6-5,195,196.0,Armador,2020
+Sam Merrill,sam merrill,1630241.0,Sam Merrill,https://cdn.nba.com/headshots/nba/latest/1040x760/1630241.png,USA,Guard,6-4,205,193.0,Armador,2020
+Cade Cunningham,cade cunningham,1630595.0,Cade Cunningham,https://cdn.nba.com/headshots/nba/latest/1040x760/1630595.png,USA,Guard,6-6,220,198.0,Armador,2021
+Jalen Green,jalen green,1630224.0,Jalen Green,https://cdn.nba.com/headshots/nba/latest/1040x760/1630224.png,USA,Guard,6-4,186,193.0,Armador,2021
+Evan Mobley,evan mobley,1630596.0,Evan Mobley,https://cdn.nba.com/headshots/nba/latest/1040x760/1630596.png,USA,Center,6-11,215,211.0,Pivô,2021
+Scottie Barnes,scottie barnes,1630567.0,Scottie Barnes,https://cdn.nba.com/headshots/nba/latest/1040x760/1630567.png,USA,Forward-Guard,6-8,237,203.0,,2021
+Jalen Suggs,jalen suggs,1630591.0,Jalen Suggs,https://cdn.nba.com/headshots/nba/latest/1040x760/1630591.png,USA,Guard,6-5,205,196.0,Armador,2021
+Josh Giddey,josh giddey,1630581.0,Josh Giddey,https://cdn.nba.com/headshots/nba/latest/1040x760/1630581.png,Australia,Guard,6-7,214,201.0,Armador,2021
+Jonathan Kuminga,jonathan kuminga,1630228.0,Jonathan Kuminga,https://cdn.nba.com/headshots/nba/latest/1040x760/1630228.png,DRC,Forward,6-7,225,201.0,Ala,2021
+Franz Wagner,franz wagner,1630532.0,Franz Wagner,https://cdn.nba.com/headshots/nba/latest/1040x760/1630532.png,Germany,Forward,6-10,220,208.0,Ala,2021
+Davion Mitchell,davion mitchell,1630558.0,Davion Mitchell,https://cdn.nba.com/headshots/nba/latest/1040x760/1630558.png,USA,Guard,6-0,202,183.0,Armador,2021
+Ziaire Williams,ziaire williams,1630533.0,Ziaire Williams,https://cdn.nba.com/headshots/nba/latest/1040x760/1630533.png,USA,Forward,6-9,185,206.0,Ala,2021
+James Bouknight,james bouknight,1630547.0,James Bouknight,https://cdn.nba.com/headshots/nba/latest/1040x760/1630547.png,USA,Guard,6-4,190,193.0,Armador,2021
+Joshua Primo,joshua primo,1630563.0,Joshua Primo,https://cdn.nba.com/headshots/nba/latest/1040x760/1630563.png,Canada,Guard,6-4,189,193.0,Armador,2021
+Chris Duarte,chris duarte,1630537.0,Chris Duarte,https://cdn.nba.com/headshots/nba/latest/1040x760/1630537.png,Dominican Republic,Guard,6-5,190,196.0,Armador,2021
+Moses Moody,moses moody,1630541.0,Moses Moody,https://cdn.nba.com/headshots/nba/latest/1040x760/1630541.png,USA,Guard,6-5,211,196.0,Armador,2021
+Corey Kispert,corey kispert,1630557.0,Corey Kispert,https://cdn.nba.com/headshots/nba/latest/1040x760/1630557.png,USA,Forward,6-6,224,198.0,Ala,2021
+Alperen Şengün,alperen sengun,1630578.0,Alperen Sengun,https://cdn.nba.com/headshots/nba/latest/1040x760/1630578.png,Turkey,Center,6-11,243,211.0,Pivô,2021
+Trey Murphy III,trey murphy iii,1630530.0,Trey Murphy III,https://cdn.nba.com/headshots/nba/latest/1040x760/1630530.png,USA,Forward,6-8,206,203.0,Ala,2021
+Tre Mann,tre mann,1630544.0,Tre Mann,https://cdn.nba.com/headshots/nba/latest/1040x760/1630544.png,USA,Guard,6-4,178,193.0,Armador,2021
+Kai Jones,kai jones,1630539.0,Kai Jones,https://cdn.nba.com/headshots/nba/latest/1040x760/1630539.png,Bahamas,Center-Forward,6-11,221,211.0,,2021
+Jalen Johnson,jalen johnson,1630552.0,Jalen Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1630552.png,USA,Forward,6-8,219,203.0,Ala,2021
+Keon Johnson,keon johnson,1630553.0,Keon Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1630553.png,USA,Guard,6-5,185,196.0,Armador,2021
+Isaiah Jackson,isaiah jackson,1630543.0,Isaiah Jackson,https://cdn.nba.com/headshots/nba/latest/1040x760/1630543.png,USA,Forward,6-8,205,203.0,Ala,2021
+Usman Garuba,usman garuba,1630586.0,Usman Garuba,https://cdn.nba.com/headshots/nba/latest/1040x760/1630586.png,Spain,Forward,6-8,229,203.0,Ala,2021
+Josh Christopher,josh christopher,1630528.0,Josh Christopher,https://cdn.nba.com/headshots/nba/latest/1040x760/1630528.png,USA,Guard,6-4,215,193.0,Armador,2021
+Quentin Grimes,quentin grimes,1629656.0,Quentin Grimes,https://cdn.nba.com/headshots/nba/latest/1040x760/1629656.png,USA,Guard,6-5,207,196.0,Armador,2021
+Bones Hyland,bones hyland,1630538.0,Bones Hyland,https://cdn.nba.com/headshots/nba/latest/1040x760/1630538.png,USA,Guard,6-2,169,188.0,Armador,2021
+Cam Thomas,cam thomas,1630560.0,Cam Thomas,https://cdn.nba.com/headshots/nba/latest/1040x760/1630560.png,Japan,Guard,6-3,210,190.0,Armador,2021
+Jaden Springer,jaden springer,1630531.0,Jaden Springer,https://cdn.nba.com/headshots/nba/latest/1040x760/1630531.png,USA,Guard,6-4,202,193.0,Armador,2021
+Day'Ron Sharpe,day'ron sharpe,1630549.0,Day'Ron Sharpe,https://cdn.nba.com/headshots/nba/latest/1040x760/1630549.png,USA,Center,6-10,265,208.0,Pivô,2021
+Santi Aldama,santi aldama,1630583.0,Santi Aldama,https://cdn.nba.com/headshots/nba/latest/1040x760/1630583.png,Spain,Forward-Center,7-0,215,213.0,Ala-Pivô,2021
+Isaiah Todd,isaiah todd,1630225.0,Isaiah Todd,https://cdn.nba.com/headshots/nba/latest/1040x760/1630225.png,USA,Forward,6-9,219,206.0,Ala,2021
+Jeremiah Robinson-Earl,jeremiah robinson-earl,1630526.0,Jeremiah Robinson-Earl,https://cdn.nba.com/headshots/nba/latest/1040x760/1630526.png,USA,Forward,6-9,240,206.0,Ala,2021
+Jason Preston,jason preston,1630554.0,Jason Preston,https://cdn.nba.com/headshots/nba/latest/1040x760/1630554.png,USA,Guard,6-3,181,190.0,Armador,2021
+Rokas Jokubaitis,rokas jokubaitis,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2021
+Herbert Jones,herbert jones,1630529.0,Herbert Jones,https://cdn.nba.com/headshots/nba/latest/1040x760/1630529.png,USA,Forward,6-7,206,201.0,Ala,2021
+Miles McBride,miles mcbride,1630540.0,Miles McBride,https://cdn.nba.com/headshots/nba/latest/1040x760/1630540.png,USA,Guard,6-2,195,188.0,Armador,2021
+JT Thor,jt thor,1630550.0,JT Thor,https://cdn.nba.com/headshots/nba/latest/1040x760/1630550.png,USA,Forward,6-9,203,206.0,Ala,2021
+Ayo Dosunmu,ayo dosunmu,1630245.0,Ayo Dosunmu,https://cdn.nba.com/headshots/nba/latest/1040x760/1630245.png,USA,Guard,6-4,201,193.0,Armador,2021
+Neemias Queta,neemias queta,1629674.0,Neemias Queta,https://cdn.nba.com/headshots/nba/latest/1040x760/1629674.png,Portugal,Center,7-0,248,213.0,Pivô,2021
+Jared Butler,jared butler,1630215.0,Jared Butler,https://cdn.nba.com/headshots/nba/latest/1040x760/1630215.png,USA,Guard,6-3,193,190.0,Armador,2021
+Joe Wieskamp,joe wieskamp,1630580.0,Joe Wieskamp,https://cdn.nba.com/headshots/nba/latest/1040x760/1630580.png,USA,Guard-Forward,6-6,205,198.0,Ala-Armador,2021
+Isaiah Livers,isaiah livers,1630587.0,Isaiah Livers,https://cdn.nba.com/headshots/nba/latest/1040x760/1630587.png,USA,Forward,6-6,232,198.0,Ala,2021
+Greg Brown III,greg brown iii,1630535.0,Greg Brown III,https://cdn.nba.com/headshots/nba/latest/1040x760/1630535.png,USA,Forward,6-7,206,201.0,Ala,2021
+Kessler Edwards,kessler edwards,1630556.0,Kessler Edwards,https://cdn.nba.com/headshots/nba/latest/1040x760/1630556.png,USA,Forward,6-7,203,201.0,Ala,2021
+Juhann Begarin,juhann begarin,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2021
+Dalano Banton,dalano banton,1630625.0,Dalano Banton,https://cdn.nba.com/headshots/nba/latest/1040x760/1630625.png,Canada,Forward,6-8,203,203.0,Ala,2021
+David Johnson,david johnson,77139.0,David Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/77139.png,USA,Guard,5-11,170,180.0,Armador,2021
+David Johnson,david johnson,1630525.0,David Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1630525.png,USA,Guard,6-4,203,193.0,Armador,2021
+Sharife Cooper,sharife cooper,1630536.0,Sharife Cooper,https://cdn.nba.com/headshots/nba/latest/1040x760/1630536.png,USA,Guard,6-0,176,183.0,Armador,2021
+Marcus Zegarowski,marcus zegarowski,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2021
+Filip Petrušev,filip petrusev,1630196.0,Filip Petrusev,https://cdn.nba.com/headshots/nba/latest/1040x760/1630196.png,Serbia,Center,6-11,225,211.0,Pivô,2021
+Brandon Boston Jr.,brandon boston jr.,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2021
+Luka Garza,luka garza,1630568.0,Luka Garza,https://cdn.nba.com/headshots/nba/latest/1040x760/1630568.png,USA,Center,6-10,243,208.0,Pivô,2021
+Charles Bassey,charles bassey,1629646.0,Charles Bassey,https://cdn.nba.com/headshots/nba/latest/1040x760/1629646.png,Nigeria,Center-Forward,6-10,230,208.0,,2021
+Sandro Mamukelashvili,sandro mamukelashvili,1630572.0,Sandro Mamukelashvili,https://cdn.nba.com/headshots/nba/latest/1040x760/1630572.png,Georgia,Forward-Center,6-9,240,206.0,Ala-Pivô,2021
+Aaron Wiggins,aaron wiggins,1630598.0,Aaron Wiggins,https://cdn.nba.com/headshots/nba/latest/1040x760/1630598.png,USA,Guard,6-5,190,196.0,Armador,2021
+Scottie Lewis,scottie lewis,1630575.0,Scottie Lewis,https://cdn.nba.com/headshots/nba/latest/1040x760/1630575.png,USA,Guard,6-5,185,196.0,Armador,2021
+Balša Koprivica,balsa koprivica,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2021
+Jericho Sims,jericho sims,1630579.0,Jericho Sims,https://cdn.nba.com/headshots/nba/latest/1040x760/1630579.png,USA,Center,6-10,250,208.0,Pivô,2021
+RaiQuan Gray,raiquan gray,1630564.0,RaiQuan Gray,https://cdn.nba.com/headshots/nba/latest/1040x760/1630564.png,USA,Forward,6-7,269,201.0,Ala,2021
+Georgios Kalaitzakis,georgios kalaitzakis,1630686.0,Georgios Kalaitzakis,https://cdn.nba.com/headshots/nba/latest/1040x760/1630686.png,Greece,Forward,6-7,192,201.0,Ala,2021
+Paolo Banchero,paolo banchero,1631094.0,Paolo Banchero,https://cdn.nba.com/headshots/nba/latest/1040x760/1631094.png,USA,Forward,6-10,250,208.0,Ala,2022
+Chet Holmgren,chet holmgren,1631096.0,Chet Holmgren,https://cdn.nba.com/headshots/nba/latest/1040x760/1631096.png,USA,Center-Forward,7-1,208,216.0,,2022
+Jabari Smith Jr.,jabari smith jr.,1631095.0,Jabari Smith Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1631095.png,USA,Forward,6-11,220,211.0,Ala,2022
+Keegan Murray,keegan murray,1631099.0,Keegan Murray,https://cdn.nba.com/headshots/nba/latest/1040x760/1631099.png,USA,Forward,6-8,225,203.0,Ala,2022
+Jaden Ivey,jaden ivey,1631093.0,Jaden Ivey,https://cdn.nba.com/headshots/nba/latest/1040x760/1631093.png,USA,Guard,6-3,195,190.0,Armador,2022
+Bennedict Mathurin,bennedict mathurin,1631097.0,Bennedict Mathurin,https://cdn.nba.com/headshots/nba/latest/1040x760/1631097.png,Canada,Guard-Forward,6-5,210,196.0,Ala-Armador,2022
+Shaedon Sharpe,shaedon sharpe,1631101.0,Shaedon Sharpe,https://cdn.nba.com/headshots/nba/latest/1040x760/1631101.png,Canada,Guard,6-5,210,196.0,Armador,2022
+Dyson Daniels,dyson daniels,1630700.0,Dyson Daniels,https://cdn.nba.com/headshots/nba/latest/1040x760/1630700.png,Australia,Guard,6-7,199,201.0,Armador,2022
+Jeremy Sochan,jeremy sochan,1631110.0,Jeremy Sochan,https://cdn.nba.com/headshots/nba/latest/1040x760/1631110.png,Poland,Forward,6-8,230,203.0,Ala,2022
+Johnny Davis,johnny davis,76526.0,Johnny Davis,https://cdn.nba.com/headshots/nba/latest/1040x760/76526.png,USA,Guard,6-2,170,188.0,Armador,2022
+Johnny Davis,johnny davis,1631098.0,Johnny Davis,https://cdn.nba.com/headshots/nba/latest/1040x760/1631098.png,USA,Guard,6-4,195,193.0,Armador,2022
+Ousmane Dieng,ousmane dieng,1631172.0,Ousmane Dieng,https://cdn.nba.com/headshots/nba/latest/1040x760/1631172.png,France,Forward,6-9,185,206.0,Ala,2022
+Jalen Williams,jalen williams,1631114.0,Jalen Williams,https://cdn.nba.com/headshots/nba/latest/1040x760/1631114.png,USA,Guard-Forward,6-5,211,196.0,Ala-Armador,2022
+Jalen Duren,jalen duren,1631105.0,Jalen Duren,https://cdn.nba.com/headshots/nba/latest/1040x760/1631105.png,USA,Center,6-10,250,208.0,Pivô,2022
+Ochai Agbaji,ochai agbaji,1630534.0,Ochai Agbaji,https://cdn.nba.com/headshots/nba/latest/1040x760/1630534.png,USA,Guard,6-5,215,196.0,Armador,2022
+Mark Williams,mark williams,1631109.0,Mark Williams,https://cdn.nba.com/headshots/nba/latest/1040x760/1631109.png,USA,Center,7-1,240,216.0,Pivô,2022
+AJ Griffin,aj griffin,1631100.0,AJ Griffin,https://cdn.nba.com/headshots/nba/latest/1040x760/1631100.png,USA,Forward,6-6,220,198.0,Ala,2022
+Tari Eason,tari eason,1631106.0,Tari Eason,https://cdn.nba.com/headshots/nba/latest/1040x760/1631106.png,USA,Forward,6-8,215,203.0,Ala,2022
+Dalen Terry,dalen terry,1631207.0,Dalen Terry,https://cdn.nba.com/headshots/nba/latest/1040x760/1631207.png,USA,Forward,6-6,210,198.0,Ala,2022
+Jake LaRavia,jake laravia,1631222.0,Jake LaRavia,https://cdn.nba.com/headshots/nba/latest/1040x760/1631222.png,USA,Forward,6-7,235,201.0,Ala,2022
+Malaki Branham,malaki branham,1631103.0,Malaki Branham,https://cdn.nba.com/headshots/nba/latest/1040x760/1631103.png,USA,Forward,6-4,180,193.0,Ala,2022
+Christian Braun,christian braun,1631128.0,Christian Braun,https://cdn.nba.com/headshots/nba/latest/1040x760/1631128.png,USA,Guard,6-6,220,198.0,Armador,2022
+Walker Kessler,walker kessler,1631117.0,Walker Kessler,https://cdn.nba.com/headshots/nba/latest/1040x760/1631117.png,USA,Center,7-2,245,218.0,Pivô,2022
+David Roddy,david roddy,1631223.0,David Roddy,https://cdn.nba.com/headshots/nba/latest/1040x760/1631223.png,USA,Forward,6-5,255,196.0,Ala,2022
+MarJon Beauchamp,marjon beauchamp,1630699.0,MarJon Beauchamp,https://cdn.nba.com/headshots/nba/latest/1040x760/1630699.png,USA,Forward,6-7,199,201.0,Ala,2022
+Blake Wesley,blake wesley,1631104.0,Blake Wesley,https://cdn.nba.com/headshots/nba/latest/1040x760/1631104.png,USA,Guard,6-4,190,193.0,Armador,2022
+Wendell Moore Jr.,wendell moore jr.,1631111.0,Wendell Moore Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1631111.png,USA,Guard,6-5,215,196.0,Armador,2022
+Nikola Jović,nikola jovic,1631107.0,Nikola Jović,https://cdn.nba.com/headshots/nba/latest/1040x760/1631107.png,Serbia,Forward,6-10,205,208.0,Ala,2022
+Patrick Baldwin Jr.,patrick baldwin jr.,1631116.0,Patrick Baldwin Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1631116.png,USA,Forward,7-0,220,213.0,Ala,2022
+TyTy Washington Jr.,tyty washington jr.,1631102.0,TyTy Washington Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1631102.png,USA,Guard,6-3,195,190.0,Armador,2022
+Peyton Watson,peyton watson,1631212.0,Peyton Watson,https://cdn.nba.com/headshots/nba/latest/1040x760/1631212.png,USA,Guard,6-8,200,203.0,Armador,2022
+Andrew Nembhard,andrew nembhard,1629614.0,Andrew Nembhard,https://cdn.nba.com/headshots/nba/latest/1040x760/1629614.png,Canada,Guard-Forward,6-4,191,193.0,Ala-Armador,2022
+Caleb Houstan,caleb houstan,1631216.0,Caleb Houstan,https://cdn.nba.com/headshots/nba/latest/1040x760/1631216.png,Canada,Guard,6-8,205,203.0,Armador,2022
+Christian Koloko,christian koloko,1631132.0,Christian Koloko,https://cdn.nba.com/headshots/nba/latest/1040x760/1631132.png,Cameroon,Center,6-11,225,211.0,Pivô,2022
+Jaylin Williams,jaylin williams,1631119.0,Jaylin Williams,https://cdn.nba.com/headshots/nba/latest/1040x760/1631119.png,USA,Forward,6-9,240,206.0,Ala,2022
+Max Christie,max christie,1631108.0,Max Christie,https://cdn.nba.com/headshots/nba/latest/1040x760/1631108.png,USA,Guard,6-5,190,196.0,Armador,2022
+Gabriele Procida,gabriele procida,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2022
+Jaden Hardy,jaden hardy,1630702.0,Jaden Hardy,https://cdn.nba.com/headshots/nba/latest/1040x760/1630702.png,USA,Guard,6-3,198,190.0,Armador,2022
+Kennedy Chandler,kennedy chandler,1631113.0,Kennedy Chandler,https://cdn.nba.com/headshots/nba/latest/1040x760/1631113.png,USA,Guard,6-0,170,183.0,Armador,2022
+Khalifa Diop,khalifa diop,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2022
+Bryce McGowens,bryce mcgowens,1631121.0,Bryce McGowens,https://cdn.nba.com/headshots/nba/latest/1040x760/1631121.png,USA,Guard,6-6,190,198.0,Armador,2022
+E.J. Liddell,e.j. liddell,1630604.0,E.J. Liddell,https://cdn.nba.com/headshots/nba/latest/1040x760/1630604.png,USA,Forward,6-6,240,198.0,Ala,2022
+Trevor Keels,trevor keels,1631211.0,Trevor Keels,https://cdn.nba.com/headshots/nba/latest/1040x760/1631211.png,USA,Guard,6-3,215,190.0,Armador,2022
+Moussa Diabaté,moussa diabate,1631217.0,Moussa Diabaté,https://cdn.nba.com/headshots/nba/latest/1040x760/1631217.png,France,Forward,6-10,210,208.0,Ala,2022
+Ryan Rollins,ryan rollins,1631157.0,Ryan Rollins,https://cdn.nba.com/headshots/nba/latest/1040x760/1631157.png,USA,Guard,6-3,180,190.0,Armador,2022
+Josh Minott,josh minott,1631169.0,Josh Minott,https://cdn.nba.com/headshots/nba/latest/1040x760/1631169.png,USA,Forward,6-8,205,203.0,Ala,2022
+Ismael Kamagate,ismael kamagate,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2022
+Vince Williams Jr.,vince williams jr.,1631246.0,Vince Williams Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1631246.png,USA,Guard,6-4,205,193.0,Armador,2022
+Kendall Brown,kendall brown,1631112.0,Kendall Brown,https://cdn.nba.com/headshots/nba/latest/1040x760/1631112.png,USA,Guard,6-7,205,201.0,Armador,2022
+Isaiah Mobley,isaiah mobley,1630600.0,Isaiah Mobley,https://cdn.nba.com/headshots/nba/latest/1040x760/1630600.png,USA,Forward,6-8,238,203.0,Ala,2022
+Matteo Spagnolo,matteo spagnolo,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2022
+Tyrese Martin,tyrese martin,1631213.0,Tyrese Martin,https://cdn.nba.com/headshots/nba/latest/1040x760/1631213.png,USA,Forward,6-6,215,198.0,Ala,2022
+Karlo Matković,karlo matkovic,1631255.0,Karlo Matković,https://cdn.nba.com/headshots/nba/latest/1040x760/1631255.png,Bosnia and Herzegovina,Forward-Center,6-10,231,208.0,Ala-Pivô,2022
+JD Davison,jd davison,1631120.0,JD Davison,https://cdn.nba.com/headshots/nba/latest/1040x760/1631120.png,USA,Guard,6-1,195,185.0,Armador,2022
+Yannick Nzosa,yannick nzosa,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2022
+Gui Santos,gui santos,1630611.0,Gui Santos,https://cdn.nba.com/headshots/nba/latest/1040x760/1630611.png,Brazil,Forward,6-7,185,201.0,Ala,2022
+Luke Travers,luke travers,1631247.0,Luke Travers,https://cdn.nba.com/headshots/nba/latest/1040x760/1631247.png,Australia,Forward,6-6,207,198.0,Ala,2022
+Jabari Walker,jabari walker,1631133.0,Jabari Walker,https://cdn.nba.com/headshots/nba/latest/1040x760/1631133.png,USA,Forward,6-7,237,201.0,Ala,2022
+Hugo Besson,hugo besson,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2022
+Victor Wembanyama,victor wembanyama,1641705.0,Victor Wembanyama,https://cdn.nba.com/headshots/nba/latest/1040x760/1641705.png,France,Forward-Center,7-4,235,224.0,Ala-Pivô,2023
+Brandon Miller,brandon miller,1641706.0,Brandon Miller,https://cdn.nba.com/headshots/nba/latest/1040x760/1641706.png,USA,Forward,6-7,200,201.0,Ala,2023
+Scoot Henderson,scoot henderson,1630703.0,Scoot Henderson,https://cdn.nba.com/headshots/nba/latest/1040x760/1630703.png,USA,Guard,6-3,207,190.0,Armador,2023
+Amen Thompson,amen thompson,1641708.0,Amen Thompson,https://cdn.nba.com/headshots/nba/latest/1040x760/1641708.png,USA,Guard-Forward,6-7,200,201.0,Ala-Armador,2023
+Ausar Thompson,ausar thompson,1641709.0,Ausar Thompson,https://cdn.nba.com/headshots/nba/latest/1040x760/1641709.png,USA,Guard-Forward,6-7,205,201.0,Ala-Armador,2023
+Anthony Black,anthony black,1641710.0,Anthony Black,https://cdn.nba.com/headshots/nba/latest/1040x760/1641710.png,USA,Guard,6-7,200,201.0,Armador,2023
+Bilal Coulibaly,bilal coulibaly,1641731.0,Bilal Coulibaly,https://cdn.nba.com/headshots/nba/latest/1040x760/1641731.png,France,Guard,6-7,195,201.0,Armador,2023
+Jarace Walker,jarace walker,1641716.0,Jarace Walker,https://cdn.nba.com/headshots/nba/latest/1040x760/1641716.png,USA,Forward,6-7,235,201.0,Ala,2023
+Taylor Hendricks,taylor hendricks,1641707.0,Taylor Hendricks,https://cdn.nba.com/headshots/nba/latest/1040x760/1641707.png,USA,Forward,6-9,215,206.0,Ala,2023
+Cason Wallace,cason wallace,1641717.0,Cason Wallace,https://cdn.nba.com/headshots/nba/latest/1040x760/1641717.png,USA,Guard,6-3,195,190.0,Armador,2023
+Jett Howard,jett howard,1641724.0,Jett Howard,https://cdn.nba.com/headshots/nba/latest/1040x760/1641724.png,USA,Guard,6-8,215,203.0,Armador,2023
+Dereck Lively II,dereck lively ii,1641726.0,Dereck Lively II,https://cdn.nba.com/headshots/nba/latest/1040x760/1641726.png,USA,Center,7-1,230,216.0,Pivô,2023
+Gradey Dick,gradey dick,1641711.0,Gradey Dick,https://cdn.nba.com/headshots/nba/latest/1040x760/1641711.png,USA,Guard-Forward,6-7,200,201.0,Ala-Armador,2023
+Jordan Hawkins,jordan hawkins,1641722.0,Jordan Hawkins,https://cdn.nba.com/headshots/nba/latest/1040x760/1641722.png,USA,Guard,6-5,190,196.0,Armador,2023
+Kobe Bufkin,kobe bufkin,1641723.0,Kobe Bufkin,https://cdn.nba.com/headshots/nba/latest/1040x760/1641723.png,USA,Guard,6-4,195,193.0,Armador,2023
+Keyonte George,keyonte george,1641718.0,Keyonte George,https://cdn.nba.com/headshots/nba/latest/1040x760/1641718.png,USA,Guard,6-4,185,193.0,Armador,2023
+Jalen Hood-Schifino,jalen hood-schifino,1641720.0,Jalen Hood-Schifino,https://cdn.nba.com/headshots/nba/latest/1040x760/1641720.png,USA,Guard,6-5,210,196.0,Armador,2023
+Jaime Jaquez Jr.,jaime jaquez jr.,1631170.0,Jaime Jaquez Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1631170.png,USA,Guard,6-6,225,198.0,Armador,2023
+Brandin Podziemski,brandin podziemski,1641764.0,Brandin Podziemski,https://cdn.nba.com/headshots/nba/latest/1040x760/1641764.png,USA,Guard,6-4,205,193.0,Armador,2023
+Cam Whitmore,cam whitmore,1641715.0,Cam Whitmore,https://cdn.nba.com/headshots/nba/latest/1040x760/1641715.png,USA,Forward,6-6,230,198.0,Ala,2023
+Noah Clowney,noah clowney,1641730.0,Noah Clowney,https://cdn.nba.com/headshots/nba/latest/1040x760/1641730.png,USA,Forward-Center,6-10,210,208.0,Ala-Pivô,2023
+Dariq Whitehead,dariq whitehead,1641727.0,Dariq Whitehead,https://cdn.nba.com/headshots/nba/latest/1040x760/1641727.png,USA,Guard-Forward,6-6,220,198.0,Ala-Armador,2023
+Kris Murray,kris murray,1631200.0,Kris Murray,https://cdn.nba.com/headshots/nba/latest/1040x760/1631200.png,USA,Forward,6-8,218,203.0,Ala,2023
+Olivier-Maxence Prosper,olivier-maxence prosper,1641765.0,Olivier-Maxence Prosper,https://cdn.nba.com/headshots/nba/latest/1040x760/1641765.png,Canada,Forward,6-7,230,201.0,Ala,2023
+Marcus Sasser,marcus sasser,1631204.0,Marcus Sasser,https://cdn.nba.com/headshots/nba/latest/1040x760/1631204.png,USA,Guard,6-1,195,185.0,Armador,2023
+Ben Sheppard,ben sheppard,1641767.0,Ben Sheppard,https://cdn.nba.com/headshots/nba/latest/1040x760/1641767.png,USA,Guard,6-6,190,198.0,Armador,2023
+Nick Smith Jr.,nick smith jr.,1641733.0,Nick Smith Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1641733.png,USA,Guard,6-2,185,188.0,Armador,2023
+Brice Sensabaugh,brice sensabaugh,1641729.0,Brice Sensabaugh,https://cdn.nba.com/headshots/nba/latest/1040x760/1641729.png,USA,Forward,6-6,235,198.0,Ala,2023
+Julian Strawther,julian strawther,1631124.0,Julian Strawther,https://cdn.nba.com/headshots/nba/latest/1040x760/1631124.png,USA,Guard,6-6,205,198.0,Armador,2023
+Kobe Brown,kobe brown,1641738.0,Kobe Brown,https://cdn.nba.com/headshots/nba/latest/1040x760/1641738.png,USA,Forward,6-7,250,201.0,Ala,2023
+James Nnaji,james nnaji,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2023
+Jalen Pickett,jalen pickett,1629618.0,Jalen Pickett,https://cdn.nba.com/headshots/nba/latest/1040x760/1629618.png,USA,Guard,6-2,202,188.0,Armador,2023
+Leonard Miller,leonard miller,1631159.0,Leonard Miller,https://cdn.nba.com/headshots/nba/latest/1040x760/1631159.png,Canada,Forward,6-10,220,208.0,Ala,2023
+Colby Jones,colby jones,1641732.0,Colby Jones,https://cdn.nba.com/headshots/nba/latest/1040x760/1641732.png,USA,Guard,6-6,207,198.0,Armador,2023
+Julian Phillips,julian phillips,1641763.0,Julian Phillips,https://cdn.nba.com/headshots/nba/latest/1040x760/1641763.png,USA,Forward,6-6,201,198.0,Ala,2023
+Andre Jackson Jr.,andre jackson jr.,1641748.0,Andre Jackson Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1641748.png,USA,Guard,6-6,209,198.0,Armador,2023
+Hunter Tyson,hunter tyson,1641816.0,Hunter Tyson,https://cdn.nba.com/headshots/nba/latest/1040x760/1641816.png,USA,Forward,6-8,215,203.0,Ala,2023
+Jordan Walsh,jordan walsh,1641775.0,Jordan Walsh,https://cdn.nba.com/headshots/nba/latest/1040x760/1641775.png,USA,Guard,6-6,205,198.0,Armador,2023
+Mouhamed Gueye,mouhamed gueye,1631243.0,Mouhamed Gueye,https://cdn.nba.com/headshots/nba/latest/1040x760/1631243.png,Senegal,Forward,6-11,210,211.0,Ala,2023
+Maxwell Lewis,maxwell lewis,1641721.0,Maxwell Lewis,https://cdn.nba.com/headshots/nba/latest/1040x760/1641721.png,USA,Forward,6-7,215,201.0,Ala,2023
+Amari Bailey,amari bailey,1641735.0,Amari Bailey,https://cdn.nba.com/headshots/nba/latest/1040x760/1641735.png,USA,Guard,6-3,185,190.0,Armador,2023
+Tristan Vukcevic,tristan vukcevic,1641774.0,Tristan Vukcevic,https://cdn.nba.com/headshots/nba/latest/1040x760/1641774.png,Italy,Forward,7-0,220,213.0,Ala,2023
+Rayan Rupert,rayan rupert,1641712.0,Rayan Rupert,https://cdn.nba.com/headshots/nba/latest/1040x760/1641712.png,France,Guard-Forward,6-7,205,201.0,Ala-Armador,2023
+Sidy Cissoko,sidy cissoko,1631321.0,Sidy Cissoko,https://cdn.nba.com/headshots/nba/latest/1040x760/1631321.png,France,Guard,6-6,220,198.0,Armador,2023
+GG Jackson II,gg jackson ii,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2023
+Seth Lundy,seth lundy,1641754.0,Seth Lundy,https://cdn.nba.com/headshots/nba/latest/1040x760/1641754.png,USA,Guard-Forward,6-4,220,193.0,Ala-Armador,2023
+Mojave King,mojave king,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2023
+Jordan Miller,jordan miller,1641757.0,Jordan Miller,https://cdn.nba.com/headshots/nba/latest/1040x760/1641757.png,USA,Guard,6-5,194,196.0,Armador,2023
+Emoni Bates,emoni bates,1641734.0,Emoni Bates,https://cdn.nba.com/headshots/nba/latest/1040x760/1641734.png,USA,Forward,6-8,202,203.0,Ala,2023
+Keyontae Johnson,keyontae johnson,1641749.0,Keyontae Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1641749.png,USA,Forward,6-4,230,193.0,Ala,2023
+Jalen Wilson,jalen wilson,1630592.0,Jalen Wilson,https://cdn.nba.com/headshots/nba/latest/1040x760/1630592.png,USA,Forward,6-6,220,198.0,Ala,2023
+Toumani Camara,toumani camara,1641739.0,Toumani Camara,https://cdn.nba.com/headshots/nba/latest/1040x760/1641739.png,Belgium,Forward,6-7,230,201.0,Ala,2023
+Jaylen Clark,jaylen clark,1641740.0,Jaylen Clark,https://cdn.nba.com/headshots/nba/latest/1040x760/1641740.png,USA,Guard,6-5,205,196.0,Armador,2023
+Jalen Slawson,jalen slawson,1641771.0,Jalen Slawson,https://cdn.nba.com/headshots/nba/latest/1040x760/1641771.png,USA,Forward,6-7,215,201.0,Ala,2023
+Isaiah Wong,isaiah wong,1631209.0,Isaiah Wong,https://cdn.nba.com/headshots/nba/latest/1040x760/1631209.png,USA,Guard,6-3,185,190.0,Armador,2023
+Tarik Biberovic,tarik biberovic,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2023
+Trayce Jackson-Davis,trayce jackson-davis,1631218.0,Trayce Jackson-Davis,https://cdn.nba.com/headshots/nba/latest/1040x760/1631218.png,USA,Forward,6-9,245,206.0,Ala,2023
+Chris Livingston,chris livingston,1641753.0,Chris Livingston,https://cdn.nba.com/headshots/nba/latest/1040x760/1641753.png,USA,Forward,6-6,220,198.0,Ala,2023
+Zaccharie Risacher,zaccharie risacher,1642258.0,Zaccharie Risacher,https://cdn.nba.com/headshots/nba/latest/1040x760/1642258.png,France,Forward,6-8,200,203.0,Ala,2024
+Alex Sarr,alex sarr,1642259.0,Alex Sarr,https://cdn.nba.com/headshots/nba/latest/1040x760/1642259.png,France,Center,7-0,205,213.0,Pivô,2024
+Reed Sheppard,reed sheppard,1642263.0,Reed Sheppard,https://cdn.nba.com/headshots/nba/latest/1040x760/1642263.png,USA,Guard,6-2,185,188.0,Armador,2024
+Stephon Castle,stephon castle,1642264.0,Stephon Castle,https://cdn.nba.com/headshots/nba/latest/1040x760/1642264.png,USA,Guard,6-6,215,198.0,Armador,2024
+Ron Holland,ron holland,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2024
+Tidjane Salaün,tidjane salaun,1642275.0,Tidjane Salaün,https://cdn.nba.com/headshots/nba/latest/1040x760/1642275.png,France,Forward,6-10,207,208.0,Ala,2024
+Donovan Clingan,donovan clingan,1642270.0,Donovan Clingan,https://cdn.nba.com/headshots/nba/latest/1040x760/1642270.png,USA,Center,7-2,280,218.0,Pivô,2024
+Rob Dillingham,rob dillingham,1642265.0,Rob Dillingham,https://cdn.nba.com/headshots/nba/latest/1040x760/1642265.png,USA,Guard,6-2,175,188.0,Armador,2024
+Zach Edey,zach edey,1641744.0,Zach Edey,https://cdn.nba.com/headshots/nba/latest/1040x760/1641744.png,Canada,Center,7-3,305,221.0,Pivô,2024
+Cody Williams,cody williams,1642262.0,Cody Williams,https://cdn.nba.com/headshots/nba/latest/1040x760/1642262.png,USA,Forward,6-8,190,203.0,Ala,2024
+Matas Buzelis,matas buzelis,1641824.0,Matas Buzelis,https://cdn.nba.com/headshots/nba/latest/1040x760/1641824.png,USA,Forward,6-8,196,203.0,Ala,2024
+Nikola Topić,nikola topic,1642260.0,Nikola Topić,https://cdn.nba.com/headshots/nba/latest/1040x760/1642260.png,Serbia,Guard,6-6,200,198.0,Armador,2024
+Devin Carter,devin carter,1642269.0,Devin Carter,https://cdn.nba.com/headshots/nba/latest/1040x760/1642269.png,USA,Guard,6-2,195,188.0,Armador,2024
+Bub Carrington,bub carrington,1642267.0,Bub Carrington,https://cdn.nba.com/headshots/nba/latest/1040x760/1642267.png,USA,Guard,6-4,190,193.0,Armador,2024
+Kel'el Ware,kel'el ware,1642276.0,Kel'el Ware,https://cdn.nba.com/headshots/nba/latest/1040x760/1642276.png,USA,Center,7-0,230,213.0,Pivô,2024
+Jared McCain,jared mccain,1642272.0,Jared McCain,https://cdn.nba.com/headshots/nba/latest/1040x760/1642272.png,USA,Guard,6-3,195,190.0,Armador,2024
+Dalton Knecht,dalton knecht,1642261.0,Dalton Knecht,https://cdn.nba.com/headshots/nba/latest/1040x760/1642261.png,USA,Forward,6-6,215,198.0,Ala,2024
+Tristan Da Silva,tristan da silva,1641783.0,Tristan da Silva,https://cdn.nba.com/headshots/nba/latest/1040x760/1641783.png,Germany,Forward,6-8,217,203.0,Ala,2024
+Ja'Kobe Walter,ja'kobe walter,1642266.0,Ja'Kobe Walter,https://cdn.nba.com/headshots/nba/latest/1040x760/1642266.png,USA,Guard,6-4,180,193.0,Armador,2024
+Jaylon Tyson,jaylon tyson,1642281.0,Jaylon Tyson,https://cdn.nba.com/headshots/nba/latest/1040x760/1642281.png,USA,Guard-Forward,6-6,215,198.0,Ala-Armador,2024
+Yves Missi,yves missi,1642274.0,Yves Missi,https://cdn.nba.com/headshots/nba/latest/1040x760/1642274.png,Cameroon,Center,6-11,235,211.0,Pivô,2024
+DaRon Holmes,daron holmes,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2024
+AJ Johnson,aj johnson,1642358.0,AJ Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1642358.png,USA,Guard,6-5,160,196.0,Armador,2024
+Kyshawn George,kyshawn george,1642273.0,Kyshawn George,https://cdn.nba.com/headshots/nba/latest/1040x760/1642273.png,Switzerland,Forward,6-8,200,203.0,Ala,2024
+Pacôme Dadiet,pacome dadiet,1642359.0,Pacôme Dadiet,https://cdn.nba.com/headshots/nba/latest/1040x760/1642359.png,France,Forward,6-9,210,206.0,Ala,2024
+Dillon Jones,dillon jones,1641794.0,Dillon Jones,https://cdn.nba.com/headshots/nba/latest/1040x760/1641794.png,USA,Forward,6-5,235,196.0,Ala,2024
+Terrence Shannon Jr.,terrence shannon jr.,1630545.0,Terrence Shannon Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1630545.png,USA,Guard-Forward,6-6,215,198.0,Ala-Armador,2024
+Ryan Dunn,ryan dunn,1642346.0,Ryan Dunn,https://cdn.nba.com/headshots/nba/latest/1040x760/1642346.png,USA,Forward,6-7,216,201.0,Ala,2024
+Isaiah Collier,isaiah collier,1642268.0,Isaiah Collier,https://cdn.nba.com/headshots/nba/latest/1040x760/1642268.png,USA,Guard,6-4,210,193.0,Armador,2024
+Baylor Scheierman,baylor scheierman,1631248.0,Baylor Scheierman,https://cdn.nba.com/headshots/nba/latest/1040x760/1631248.png,USA,Guard,6-6,205,198.0,Armador,2024
+Jonathan Mogbo,jonathan mogbo,1642367.0,Jonathan Mogbo,https://cdn.nba.com/headshots/nba/latest/1040x760/1642367.png,USA,Forward,6-9,225,206.0,Ala,2024
+Kyle Filipowski,kyle filipowski,1642271.0,Kyle Filipowski,https://cdn.nba.com/headshots/nba/latest/1040x760/1642271.png,USA,Center,6-11,250,211.0,Pivô,2024
+Tyler Smith,tyler smith,1641890.0,Tyler Smith,https://cdn.nba.com/headshots/nba/latest/1040x760/1641890.png,USA,Forward,6-9,224,206.0,Ala,2024
+Tyler Kolek,tyler kolek,1642278.0,Tyler Kolek,https://cdn.nba.com/headshots/nba/latest/1040x760/1642278.png,USA,Guard,6-2,195,188.0,Armador,2024
+Johnny Furphy,johnny furphy,1642277.0,Johnny Furphy,https://cdn.nba.com/headshots/nba/latest/1040x760/1642277.png,Australia,Guard,6-8,200,203.0,Armador,2024
+Juan Nunez,juan nunez,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2024
+Bobi Klintman,bobi klintman,1641752.0,Bobi Klintman,https://cdn.nba.com/headshots/nba/latest/1040x760/1641752.png,Sweden,Forward,6-9,225,206.0,Ala,2024
+Ajay Mitchell,ajay mitchell,1642349.0,Ajay Mitchell,https://cdn.nba.com/headshots/nba/latest/1040x760/1642349.png,Belgium,Guard,6-4,190,193.0,Armador,2024
+Jaylen Wells,jaylen wells,1642377.0,Jaylen Wells,https://cdn.nba.com/headshots/nba/latest/1040x760/1642377.png,USA,Forward,6-7,,201.0,Ala,2024
+Oso Ighodaro,oso ighodaro,1642345.0,Oso Ighodaro,https://cdn.nba.com/headshots/nba/latest/1040x760/1642345.png,USA,Forward,6-11,235,211.0,Ala,2024
+Adem Bona,adem bona,1641737.0,Adem Bona,https://cdn.nba.com/headshots/nba/latest/1040x760/1641737.png,Nigeria,Forward,6-10,235,208.0,Ala,2024
+KJ Simpson,kj simpson,1642354.0,KJ Simpson,https://cdn.nba.com/headshots/nba/latest/1040x760/1642354.png,USA,Guard,6-2,189,188.0,Armador,2024
+Nikola Djurisic,nikola djurisic,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2024
+Pelle Larsson,pelle larsson,1641796.0,Pelle Larsson,https://cdn.nba.com/headshots/nba/latest/1040x760/1641796.png,Sweden,Guard,6-5,215,196.0,Armador,2024
+Jamal Shead,jamal shead,1642347.0,Jamal Shead,https://cdn.nba.com/headshots/nba/latest/1040x760/1642347.png,USA,Guard,6-1,200,185.0,Armador,2024
+Cam Christie,cam christie,1642353.0,Cam Christie,https://cdn.nba.com/headshots/nba/latest/1040x760/1642353.png,USA,Guard,6-5,190,196.0,Armador,2024
+Antonio Reeves,antonio reeves,1641810.0,Antonio Reeves,https://cdn.nba.com/headshots/nba/latest/1040x760/1641810.png,USA,Guard,6-5,205,196.0,Armador,2024
+Harrison Ingram,harrison ingram,1631127.0,Harrison Ingram,https://cdn.nba.com/headshots/nba/latest/1040x760/1631127.png,USA,Forward,6-5,230,196.0,Ala,2024
+Tristen Newton,tristen newton,1641803.0,Tristen Newton,https://cdn.nba.com/headshots/nba/latest/1040x760/1641803.png,USA,Guard,6-5,190,196.0,Armador,2024
+Enrique Freeman,enrique freeman,1642402.0,Enrique Freeman,https://cdn.nba.com/headshots/nba/latest/1040x760/1642402.png,USA,Forward,6-9,220,206.0,Ala,2024
+Melvin Ajinça,melvin ajinca,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2024
+Quinten Post,quinten post,1642366.0,Quinten Post,https://cdn.nba.com/headshots/nba/latest/1040x760/1642366.png,Netherlands,Center,7-0,238,213.0,Pivô,2024
+Cam Spencer,cam spencer,1642285.0,Cam Spencer,https://cdn.nba.com/headshots/nba/latest/1040x760/1642285.png,USA,Guard,6-3,205,190.0,Armador,2024
+Anton Watson,anton watson,1641817.0,Anton Watson,https://cdn.nba.com/headshots/nba/latest/1040x760/1641817.png,USA,Forward,6-8,225,203.0,Ala,2024
+Bronny James,bronny james,1642355.0,Bronny James,https://cdn.nba.com/headshots/nba/latest/1040x760/1642355.png,USA,Guard,6-2,210,188.0,Armador,2024
+Kevin McCullar Jr.,kevin mccullar jr.,1641755.0,Kevin McCullar Jr.,https://cdn.nba.com/headshots/nba/latest/1040x760/1641755.png,USA,Guard,6-6,210,198.0,Armador,2024
+Ulrich Chomche,ulrich chomche,1642279.0,Ulrich Chomche,https://cdn.nba.com/headshots/nba/latest/1040x760/1642279.png,Cameroon,Center,6-11,235,211.0,Pivô,2024
+Ariel Hukporti,ariel hukporti,1630574.0,Ariel Hukporti,https://cdn.nba.com/headshots/nba/latest/1040x760/1630574.png,Germany,Center,7-0,246,213.0,Pivô,2024
+Cooper Flagg,cooper flagg,1642843.0,Cooper Flagg,https://cdn.nba.com/headshots/nba/latest/1040x760/1642843.png,USA,Forward,6-9,205,206.0,Ala,2025
+Dylan Harper,dylan harper,1642844.0,Dylan Harper,https://cdn.nba.com/headshots/nba/latest/1040x760/1642844.png,USA,Guard,6-5,215,196.0,Armador,2025
+VJ Edgecombe,vj edgecombe,1642845.0,VJ Edgecombe,https://cdn.nba.com/headshots/nba/latest/1040x760/1642845.png,USA,Guard,6-4,190,193.0,Armador,2025
+Kon Knueppel,kon knueppel,1642851.0,Kon Knueppel,https://cdn.nba.com/headshots/nba/latest/1040x760/1642851.png,USA,Guard-Forward,6-6,215,198.0,Ala-Armador,2025
+Ace Bailey,ace bailey,1642846.0,Ace Bailey,https://cdn.nba.com/headshots/nba/latest/1040x760/1642846.png,USA,Forward,6-9,200,206.0,Ala,2025
+Tre Johnson,tre johnson,1642848.0,Tre Johnson,https://cdn.nba.com/headshots/nba/latest/1040x760/1642848.png,USA,Guard,6-5,190,196.0,Armador,2025
+Jeremiah Fears,jeremiah fears,1642847.0,Jeremiah Fears,https://cdn.nba.com/headshots/nba/latest/1040x760/1642847.png,USA,Guard,6-3,190,190.0,Armador,2025
+Egor Dёmin,egor diomin,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2025
+Collin Murray-Boyles,collin murray-boyles,1642867.0,Collin Murray-Boyles,https://cdn.nba.com/headshots/nba/latest/1040x760/1642867.png,USA,Forward,6-7,245,201.0,Ala,2025
+Khaman Maluach,khaman maluach,1642863.0,Khaman Maluach,https://cdn.nba.com/headshots/nba/latest/1040x760/1642863.png,South Sudan,Center,7-1,250,216.0,Pivô,2025
+Cedric Coward,cedric coward,1642907.0,Cedric Coward,https://cdn.nba.com/headshots/nba/latest/1040x760/1642907.png,USA,Guard,6-5,206,196.0,Armador,2025
+Noa Essengue,noa essengue,1642855.0,Noa Essengue,https://cdn.nba.com/headshots/nba/latest/1040x760/1642855.png,France,Forward,6-8,194,203.0,Ala,2025
+Derik Queen,derik queen,1642852.0,Derik Queen,https://cdn.nba.com/headshots/nba/latest/1040x760/1642852.png,USA,Center,6-9,250,206.0,Pivô,2025
+Carter Bryant,carter bryant,1642868.0,Carter Bryant,https://cdn.nba.com/headshots/nba/latest/1040x760/1642868.png,USA,Forward,6-6,220,198.0,Ala,2025
+Thomas Sorber,thomas sorber,1642850.0,Thomas Sorber,https://cdn.nba.com/headshots/nba/latest/1040x760/1642850.png,USA,Center,6-9,250,206.0,Pivô,2025
+Yang Hansen,yang hansen,1642905.0,Yang Hansen,https://cdn.nba.com/headshots/nba/latest/1040x760/1642905.png,China,Center,7-1,270,216.0,Pivô,2025
+Joan Beringer,joan beringer,1642866.0,Joan Beringer,https://cdn.nba.com/headshots/nba/latest/1040x760/1642866.png,France,Forward,6-11,230,211.0,Ala,2025
+Walter Clayton,walter clayton,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2025
+Nolan Traoré,nolan traore,1642849.0,Nolan Traore,https://cdn.nba.com/headshots/nba/latest/1040x760/1642849.png,France,Guard,6-3,185,190.0,Armador,2025
+Kasparas Jakučionis,kasparas jakucionis,1642857.0,Kasparas Jakučionis,https://cdn.nba.com/headshots/nba/latest/1040x760/1642857.png,Lithuania,Guard,6-5,200,196.0,Armador,2025
+Will Riley,will riley,1642860.0,Will Riley,https://cdn.nba.com/headshots/nba/latest/1040x760/1642860.png,USA,Forward,6-9,180,206.0,Ala,2025
+Drake Powell,drake powell,1642962.0,Drake Powell,https://cdn.nba.com/headshots/nba/latest/1040x760/1642962.png,USA,Guard-Forward,6-5,195,196.0,Ala-Armador,2025
+Asa Newell,asa newell,1642854.0,Asa Newell,https://cdn.nba.com/headshots/nba/latest/1040x760/1642854.png,USA,Forward,6-10,220,208.0,Ala,2025
+Nique Clifford,nique clifford,1642363.0,Nique Clifford,https://cdn.nba.com/headshots/nba/latest/1040x760/1642363.png,USA,Guard,6-5,175,196.0,Armador,2025
+Jase Richardson,jase richardson,1642859.0,Jase Richardson,https://cdn.nba.com/headshots/nba/latest/1040x760/1642859.png,USA,Guard,6-1,180,185.0,Armador,2025
+Ben Saraf,ben saraf,1642879.0,Ben Saraf,https://cdn.nba.com/headshots/nba/latest/1040x760/1642879.png,Israel,Guard,6-6,200,198.0,Armador,2025
+Danny Wolf,danny wolf,1642874.0,Danny Wolf,https://cdn.nba.com/headshots/nba/latest/1040x760/1642874.png,USA,Forward,6-11,250,211.0,Ala,2025
+Hugo González,hugo gonzalez,1642864.0,Hugo González,https://cdn.nba.com/headshots/nba/latest/1040x760/1642864.png,Spain,Guard,6-6,200,198.0,Armador,2025
+Liam McNeeley,liam mcneeley,1642862.0,Liam McNeeley,https://cdn.nba.com/headshots/nba/latest/1040x760/1642862.png,USA,Forward,6-7,210,201.0,Ala,2025
+Yanic Konan Niederhäuser,yanic konan niederhauser,1642949.0,Yanic Konan Niederhäuser,https://cdn.nba.com/headshots/nba/latest/1040x760/1642949.png,Switzerland,Center,6-11,242,211.0,Pivô,2025
+Rasheer Fleming,rasheer fleming,1642853.0,Rasheer Fleming,https://cdn.nba.com/headshots/nba/latest/1040x760/1642853.png,USA,Forward,6-9,240,206.0,Ala,2025
+Noah Penda,noah penda,1642869.0,Noah Penda,https://cdn.nba.com/headshots/nba/latest/1040x760/1642869.png,France,Guard-Forward,6-7,215,201.0,Ala-Armador,2025
+Sion James,sion james,1642883.0,Sion James,https://cdn.nba.com/headshots/nba/latest/1040x760/1642883.png,USA,Guard,6-5,220,196.0,Armador,2025
+Ryan Kalkbrenner,ryan kalkbrenner,1641750.0,Ryan Kalkbrenner,https://cdn.nba.com/headshots/nba/latest/1040x760/1641750.png,USA,Center,7-1,256,216.0,Pivô,2025
+Johni Broome,johni broome,1641780.0,Johni Broome,https://cdn.nba.com/headshots/nba/latest/1040x760/1641780.png,USA,Forward,6-9,244,206.0,Ala,2025
+Adou Thiero,adou thiero,1642876.0,Adou Thiero,https://cdn.nba.com/headshots/nba/latest/1040x760/1642876.png,USA,Guard,6-7,220,201.0,Armador,2025
+Chaz Lanier,chaz lanier,1642404.0,Chaz Lanier,https://cdn.nba.com/headshots/nba/latest/1040x760/1642404.png,USA,Guard,6-3,206,190.0,Armador,2025
+Kam Jones,kam jones,1642880.0,Kam Jones,https://cdn.nba.com/headshots/nba/latest/1040x760/1642880.png,USA,Guard,6-4,200,193.0,Armador,2025
+Alijah Martin,alijah martin,1642918.0,Alijah Martin,https://cdn.nba.com/headshots/nba/latest/1040x760/1642918.png,USA,Guard,6-2,210,188.0,Armador,2025
+Micah Peavy,micah peavy,1642877.0,Micah Peavy,https://cdn.nba.com/headshots/nba/latest/1040x760/1642877.png,USA,Guard-Forward,6-7,215,201.0,Ala-Armador,2025
+Koby Brea,koby brea,1642886.0,Koby Brea,https://cdn.nba.com/headshots/nba/latest/1040x760/1642886.png,USA,Guard,6-5,215,196.0,Armador,2025
+Maxime Raynaud,maxime raynaud,1642875.0,Maxime Raynaud,https://cdn.nba.com/headshots/nba/latest/1040x760/1642875.png,France,Center,7-1,250,216.0,Pivô,2025
+Jamir Watkins,jamir watkins,1642364.0,Jamir Watkins,https://cdn.nba.com/headshots/nba/latest/1040x760/1642364.png,USA,Forward,6-6,210,198.0,Ala,2025
+Brooks Barnhizer,brooks barnhizer,1642964.0,Brooks Barnhizer,https://cdn.nba.com/headshots/nba/latest/1040x760/1642964.png,USA,Guard,6-5,230,196.0,Armador,2025
+Rocco Zikarsky,rocco zikarsky,1642911.0,Rocco Zikarsky,https://cdn.nba.com/headshots/nba/latest/1040x760/1642911.png,Australia,Center,7-3,227,221.0,Pivô,2025
+Amari Williams,amari williams,1642873.0,Amari Williams,https://cdn.nba.com/headshots/nba/latest/1040x760/1642873.png,United Kingdom,Forward-Center,6-11,250,211.0,Ala-Pivô,2025
+Bogoljub Markovic,bogoljub markovic,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2025
+Javon Small,javon small,1642914.0,Javon Small,https://cdn.nba.com/headshots/nba/latest/1040x760/1642914.png,USA,Guard,6-1,190,185.0,Armador,2025
+Tyrese Proctor,tyrese proctor,1642878.0,Tyrese Proctor,https://cdn.nba.com/headshots/nba/latest/1040x760/1642878.png,Australia,Guard,6-4,185,193.0,Armador,2025
+Kobe Sanders,kobe sanders,1642920.0,Kobe Sanders,https://cdn.nba.com/headshots/nba/latest/1040x760/1642920.png,USA,Guard,6-8,207,203.0,Armador,2025
+Mohamed Diawara,mohamed diawara,1642885.0,Mohamed Diawara,https://cdn.nba.com/headshots/nba/latest/1040x760/1642885.png,France,Forward,6-9,225,206.0,Ala,2025
+Alex Toohey,alex toohey,1642893.0,Alex Toohey,https://cdn.nba.com/headshots/nba/latest/1040x760/1642893.png,Australia,,,,,,2025
+John Tonje,john tonje,1642910.0,John Tonje,https://cdn.nba.com/headshots/nba/latest/1040x760/1642910.png,USA,Guard,6-4,218,193.0,Armador,2025
+Taelon Peter,taelon peter,1643007.0,Taelon Peter,https://cdn.nba.com/headshots/nba/latest/1040x760/1643007.png,USA,Guard,6-3,185,190.0,Armador,2025
+Lachlan Olbrich,lachlan olbrich,1642950.0,Lachlan Olbrich,https://cdn.nba.com/headshots/nba/latest/1040x760/1642950.png,Australia,Center,6-8,236,203.0,Pivô,2025
+Will Richard,will richard,1642954.0,Will Richard,https://cdn.nba.com/headshots/nba/latest/1040x760/1642954.png,USA,Guard,6-3,206,190.0,Armador,2025
+Max Shulga,max shulga,1642917.0,Max Shulga,https://cdn.nba.com/headshots/nba/latest/1040x760/1642917.png,Ukraine,Guard,6-4,210,193.0,Armador,2025
+Saliou Niang,saliou niang,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2025
+Jahmai Mashack,jahmai mashack,,,https://cdn.nba.com/headshots/nba/latest/1040x760/<NA>.png,,,,,,,2025
